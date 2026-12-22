@@ -9,3 +9,9 @@
 - Not a system distribution or stable release.
 
 Historical dates in development records identify the underlying research, not the dates of public Git commits.
+
+## 2026-12-22 — Governance setup
+
+- Added component-level license policy and standard text library; candidate assignments remain explicit-review decisions.
+- Added upstream revision references, root provenance ledger, acknowledgements and contribution/security/disclaimer guidance.
+- Documented the private-to-public release workflow; no upstream fork or outreach was performed.

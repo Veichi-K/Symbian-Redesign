@@ -1,0 +1,5 @@
+repository	revision	purpose
+NeoSymbian/build	6e07ad27052c81cfda2ba2324a2f9d0e1371df72	historical-build-reference
+NeoSymbian/kernel	6bbd51cbbd4b2b326beeb49065fb71ebefb9e809	historical-kernel-reference
+NeoSymbian/docs	ac87e024f210bb02f682db24ea910587399384bd	documentation-reference-only
+NeoSymbian/neoqemu	f9e2369a4bb108e430c965878ef695743afb9983	emulator-reference-only

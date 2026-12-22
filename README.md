@@ -22,6 +22,12 @@ The project is in a research and reconstruction phase. This repository will grad
 
 Historical experiments started on 2026-10-20; NeoSymbian was evaluated as a modernization reference beginning on 2026-12-18. Historical results and upstream-based work are identified separately. No claim of priority over other projects is made.
 
+## 公开项目治理 / Project governance
+
+[许可与许可证原文 / License policy](LICENSE.md) · [来源台账 / Provenance](PROVENANCE.md) · [上游关系 / Upstream](UPSTREAM.md) · [致谢 / Acknowledgements](ACKNOWLEDGEMENTS.md)
+
+[贡献指南 / Contributing](CONTRIBUTING.md) · [公开发布流程 / Publication workflow](docs/PUBLICATION.md) · [安全报告 / Security](SECURITY.md) · [独立项目声明 / Disclaimer](DISCLAIMER.md)
+
 ## 上游与致谢 / Upstream and attribution
 
 [NeoSymbian/kernel](https://github.com/NeoSymbian/kernel)
@@ -36,6 +42,6 @@ We acknowledge the work of the upstream projects. This repository is not a GitHu
 
 ## 许可 / Licensing
 
-尚未为本仓库的独立成果指定整体许可证。NeoSymbian/build 和 Phorepoc/symbian-2010 的仓库页面均声明 EPL-1.0；具体内容仍须逐项核验并保留原始版权、许可证和 NOTICE。Symbian 源码、固件及 SDK 的许可和分发条件须分别核实。
+本仓库采用按来源分类的许可治理，独立软件与文档拟分别采用 Apache-2.0 和 CC BY 4.0；具体许可仍须明确确认，不设全仓统一许可证。NeoSymbian/build 和 Phorepoc/symbian-2010 的仓库页面均声明 EPL-1.0；具体内容仍须逐项核验并保留原始版权、许可证和 NOTICE。Symbian 源码、固件及 SDK 的许可和分发条件须分别核实。
 
-No overall license has yet been selected for this repository's independent work. NeoSymbian/build and Phorepoc/symbian-2010 each declare EPL-1.0 at repository level; specific materials must be checked individually, with their original copyright, license and NOTICE retained. Symbian source, firmware and SDK distribution terms require separate verification.
+The repository uses per-origin licensing governance, with Apache-2.0 for independent software and CC BY 4.0 for original documentation proposed; specific grants require explicit confirmation, and there is no blanket license. NeoSymbian/build and Phorepoc/symbian-2010 each declare EPL-1.0 at repository level; specific materials must be checked individually, with their original copyright, license and NOTICE retained. Symbian source, firmware and SDK distribution terms require separate verification.

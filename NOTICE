@@ -1,0 +1,7 @@
+Symbian-Redesign — independent research project
+
+This notice records attribution and provenance boundaries. It does not replace applicable third-party copyright notices or create a blanket license. See SOURCES.md, UPSTREAM.md, PROVENANCE.md and LICENSE.md.
+
+Historical Symbian source and NeoSymbian are separately attributed. QEMU and other toolchain projects retain their respective rights and licenses. The first public research snapshot includes no OEM ROM, historical SDK, upstream source tree or private corpus. Historical screenshots identify an experimental application, not an official Nokia or Symbian release.
+
+Original project work is distinct from upstream contributions. Any future included third-party material must retain all required notices alongside the relevant files.

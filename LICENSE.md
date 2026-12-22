@@ -1,13 +1,23 @@
-# Licensing and publication boundaries / 许可与公开边界
+# Licensing policy / 许可治理
 
-This is an initial public research snapshot. The repository does not assert a single license over all historical or upstream materials.
+Symbian-Redesign is a multi-origin research repository. Individual files or clearly identified components may be licensed separately. **No repository-wide license overrides third-party rights.** Standard license texts are in [LICENSES/](LICENSES/README.md).
 
-The independent E32 tool and curated documentation are published for review; the independent-source license selection is still to be finalized. No claim is made that all contents are under EPL, Apache or GPL merely because they reference those projects. All original applicable notices and license terms must be preserved. Publication of a file does not grant permission to redistribute other materials.
+## Classification and proposed policy / 分类与拟采用方案
 
-The original historical Symbian source archive, third-party QEMU modifications, SDK, OEM firmware, ROM images, fonts and samples require separate provenance and redistribution review. None of those source trees, firmware/SDK binaries or private sample corpora are included in this batch.
+| Material / 内容类别 | Policy / 处理方式 |
+|---|---|
+| Verified original, independently authored software | Proposed Apache-2.0; applies only once explicitly declared for that component by an authorized rightsholder |
+| Original research documents, figures | Proposed CC BY 4.0, subject to rights review; do not automatically include screenshots or third-party images |
+| Unmodified historical Symbian source | Preserve its actual file/component license (often EPL-1.0) and notices |
+| Modified/derived historical source | Preserve source provenance and applicable obligations; use EPL-2.0 only if the relevant upstream terms permit and after specific review |
+| NeoSymbian code | Honor the exact upstream file license and retain attribution; distinguish unchanged and modified files |
+| QEMU/GCC and runtime material | Retain applicable upstream terms, including exceptions only where originally granted; do not relabel |
+| OEM firmware, SDK, ROM images, fonts, icons, unclear source | Exclude until redistribution rights are verified |
 
-- [Sources and licensing leads](SOURCES.md)
-- [NeoSymbian/kernel](https://github.com/NeoSymbian/kernel) — consult upstream per-file declarations.
-- [QEMU](https://gitlab.com/qemu-project/qemu) — preserve applicable licenses for any future derived code.
+## Current release / 当前首批
 
-中文：本次公开不等于全仓统一开源授权。自研工具许可待最终确认；第三方材料按具体原始许可处理，不分发固件、SDK、ROM、字体或私有样本。后续在对应目录补充确切许可和署名。
+The first publication, commit [3719ff5f](https://github.com/Veichi-K/Symbian-Redesign/commit/3719ff5f620dcc28a60c76a3053aa1e4a3877b1e), includes research summaries, a historical screenshot and independent host-side validator source. This governance update prepares the Apache-2.0 and CC-BY-4.0 categories but does **not** retroactively grant a new license to an unreviewed file or make a blanket licensing assertion. The independent code/document license assignment awaits final explicit confirmation. See the root [provenance ledger](PROVENANCE.md).
+
+The license texts in LICENSES are not declarations on behalf of upstream maintainers. All applicable original notices must be retained. Source-only publication and binary distribution have different obligations; binary releases require an explicit review of corresponding source availability and notices.
+
+中文：先搭建许可制度，具体代码、文档或截图的许可另由相应权利人明确；不擅自统一全仓，不分发权利不明的历史材料。

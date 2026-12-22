@@ -1,0 +1,20 @@
+# Provenance ledger / 来源台账
+
+Publication is organized by provenance, not by build success alone.
+
+| Public material | Origin | Verification | License status |
+|---|---|---|---|
+| `docs/devlog/2026-10-22-SR-013.md` through `2026-10-29-SR-046.md` | Curated summaries of independent historical ARM32 work using historical Symbian/QEMU references | Original report SHA-256 values and scope in each record | Original text, CC BY 4.0 proposed; third-party rights excluded |
+| `independent/e32-tooling/e32strict/` | Independently implemented Python E32 checker; WB-SRC-008 accepted 2026-11-18, source format facts verified against historical E32 layout | Original-source SHA-256 ledger, 19 synthetic tests on 2026-12-22; original 141-image corpus not supplied | Apache-2.0 proposed for verified independent code; final declaration pending |
+| `independent/cone-demo/sr046-native-cone.png` | Historical capture of own test program in real ARM QEMU guest; original S60-Reborn title | Screenshot identity documented in SR-046 | Published evidence; screenshot/font/other possible third-party rights not granted under proposed document license |
+| `README.md`, `SOURCES.md`, `docs/`, governance files | Project-authored curated documentation; links to separately owned third-party resources | Reviewed for references and boundaries | Document license pending |
+| `LICENSES/*.txt` | Standard license text copies, pinned SPDX source | Canonical origins in LICENSES/README.md | Reference texts; not project-specific grants |
+| `UPSTREAMS.lock.tsv` | Verified upstream public commit references | Commit identities checked | Metadata only; not source archive or complete build lock |
+
+Component-specific ledger: [E32 validator provenance](independent/e32-tooling/e32strict/PROVENANCE.md).
+
+## For future releases / 后续登记要求
+
+Each new asset should record: original module/author, historical task/date, source or reproducible recipe, original hash and release hash, upstream URL and fixed revision, modification summary, license identifier and retained notices, actual verification result, remaining limitations, public/private decision, and release commit. For downstream/derived files, include source availability and any required corresponding source information.
+
+Never publish internal agent prompts, personal paths, recordings, private corpora, device identifiers, secrets or third-party binaries without authorization. Own compilation alone does not establish ownership of the input code.
