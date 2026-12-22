@@ -25,3 +25,8 @@ Historical dates in development records identify the underlying research, not th
 
 - 公开 [11 月工具的历史摘要与复核边界](devlog/2026-11-11-host-tools.md)。重跑公开 E32 测试，19 项通过。
 - Published [historical tool measurements and a layout limitation](devlog/2026-11-11-host-tools.md). All 19 public E32 tests passed again.
+
+## 2026-12-22 — 虚拟机验证 / Guest verification
+
+- [八项复跑与八组历史观测](devlog/2026-12-22-guest-results.md)分列两个镜像，记录只读限制及服务失败。
+- Published [eight repeat runs and eight archived observations](devlog/2026-12-22-guest-results.md) with image and disk identities, service failures and [component provenance](upstream/UPSTREAM.md). No code or system images were added.

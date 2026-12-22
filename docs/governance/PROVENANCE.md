@@ -26,3 +26,9 @@ Never publish internal agent prompts, personal paths, recordings, private corpor
 [SR-032, SR-033 and SR-068](../devlog/2026-11-11-host-tools.md) record original host-side measurements, acceptance hashes and December checks. The source and inputs remain excluded. The [license register](../../LICENSES/LICENSE-GRANTS.md) is unchanged.
 
 本次只公布独立工具的验收摘要和测试事实。新增日志未列入已有授权，工具源码及输入未随附。
+
+## 2026-12-22 · 上游路线 / Upstream-based experiments
+
+[Guest measurements](../devlog/2026-12-22-guest-results.md) distinguish eight new runs from eight archived observations. [Component sources](../upstream/UPSTREAM.md) identify original authorship boundaries and adaptations. Images, raw captures, programs, patches and test data are excluded. Neither new development record is listed in the existing license grants.
+
+两篇新日志只发布研究事实。上游实现与本项目改动分别登记，原始数据与代码不随附。已有软件及文字授权范围不变。

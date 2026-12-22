@@ -12,9 +12,12 @@ Research, reconstruction and modernization of Symbian based on a standard, gener
 
 ## 项目状态 / Project status
 
-本项目处于研究和重建阶段。公开仓库将逐步收录经整理的独立成果，以及与上游项目相关的材料。项目目标不代表系统已完成启动或兼容性验证。
+在指定的 QEMU 虚拟机中，我们已验证 ARM64 内核能够启动文件服务与命令行，并运行 ARM32 E32 程序。八项只读复跑覆盖介质属性、跨库异常、异步通信、内存图形与编解码、内存流和 XML。CenRep 与 AppArc 仍受阻，完整桌面与现代设备适配尚未验证。
 
-The project is in a research and reconstruction phase. This repository will gradually include curated independent work and materials related to upstream projects. The project goals do not imply that boot or compatibility has been verified.
+In a specific QEMU configuration, an ARM64 kernel reached file services and a shell and ran ARM32 E32 programs. Eight read-only repeat runs covered media reporting, C++ exceptions, asynchronous IPC, graphics and codecs, memory streams and XML. CenRep and AppArc remain blocked. A full desktop and modern device support remain unverified.
+
+- [虚拟机实测与输入哈希 / Guest measurements and input hashes](docs/devlog/2026-12-22-guest-results.md)
+- [早期独立工具复核 / Independent host tool review](docs/devlog/2026-11-11-host-tools.md)
 
 ## 首批公开成果 / Initial public research snapshot
 

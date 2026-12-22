@@ -7,3 +7,6 @@ Historical Symbian source and NeoSymbian are separately attributed. QEMU and oth
 Original project work is distinct from upstream contributions. Any future included third-party material must retain all required notices alongside the relevant files.
 
 Project-authored software and textual documentation listed in LICENSES/LICENSE-GRANTS.md have the designated Apache-2.0 and CC BY 4.0 grants respectively, approved by the project maintainer on 2026-12-22. Exclusions remain in force.
+
+2026-12-22 guest research update
+The measurements acknowledge NeoSymbian, Phorepoc, Nokia and Symbian contributors, the FShell and image codec authors, GCC and QEMU contributors. See docs/upstream/UPSTREAM.md for file-level references. This update distributes observations only and adds no license grant.

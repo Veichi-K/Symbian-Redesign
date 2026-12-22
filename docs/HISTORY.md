@@ -20,3 +20,9 @@ This chronology distinguishes the project's independent experimental work from l
 [2026-11-11 的 UART、FAT16 与 E32 工具](devlog/2026-11-11-host-tools.md)于 2026-12-22 复核并公开测量记录。原始 ARM32 工作与后续样本分列。
 
 [UART, FAT16 and E32 tools from 2026-11-11](devlog/2026-11-11-host-tools.md) were rechecked on 2026-12-22. The record separates historical work from later sample tests.
+
+## 2026-12-20 至 22 日 / 20–22 December 2026
+
+[两套来宾镜像的实验记录](devlog/2026-12-22-guest-results.md)于 12 月 22 日公开。此阶段基于 NeoSymbian 的构建与内核，分别记录上游、局部修改和新增验证程序的作用。
+
+[Guest evidence for two images](devlog/2026-12-22-guest-results.md) was published on 22 December. This line uses NeoSymbian build and kernel work, local adaptations and additional test clients.
