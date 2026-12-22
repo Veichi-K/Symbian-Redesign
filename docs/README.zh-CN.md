@@ -1,5 +1,6 @@
 <div align="center">
-  <h1>Symbian-Rebuild/Redesign</h1>
+  <img src="../assets/branding/project-banner.webp" alt="Symbian Rebuild：从经典移动系统走向现代平台" width="100%">
+  <p><sub>项目概念图，非系统实机运行截图。</sub></p>
   <p><strong>让 Symbian 在现代设备上焕发新生。</strong></p>
   <p><a href="../README.md">English</a> · <strong>简体中文</strong></p>
   <p><a href="#项目状态">项目进展</a> · <a href="../results/README.zh-CN.md">正式成果</a> · <a href="HISTORY.md">研究时间线</a> · <a href="ROADMAP.md">路线图</a> · <a href="CHANGELOG.md">更新日志</a> · <a href="../.github/CONTRIBUTING.md">贡献指南</a></p>

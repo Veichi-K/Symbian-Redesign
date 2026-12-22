@@ -1,5 +1,6 @@
 <div align="center">
-  <h1>Symbian-Rebuild/Redesign</h1>
+  <img src="assets/branding/project-banner.webp" alt="Symbian Rebuild: from a classic mobile system to modern platforms" width="100%">
+  <p><sub>Concept artwork, not a screenshot of a running system.</sub></p>
   <p><strong>Bringing Symbian back to life for modern devices.</strong></p>
   <p><strong>English</strong> · <a href="docs/README.zh-CN.md">简体中文</a></p>
   <p><a href="#project-status">Progress</a> · <a href="results/">Results</a> · <a href="docs/HISTORY.md">Research</a> · <a href="docs/ROADMAP.md">Roadmap</a> · <a href="docs/CHANGELOG.md">Changelog</a> · <a href=".github/CONTRIBUTING.md">Contributing</a></p>
