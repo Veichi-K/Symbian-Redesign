@@ -1,5 +1,11 @@
 # Symbian-Redesign
 
+## 项目初心 / Why this project exists
+
+Symbian系统、Nokia手机给我们留下了那个时代不可磨灭的记忆。为了致敬Nokia及Symbian系统在当年带给我们的欢声笑语，也为了怀念我们过去的自己，在此重新将尘封已久的Symbian系统捡起，我打算以S60v5为基础重构Symbian系统，使其得以在当今先进的设备中工作，或者在其他平台上模拟运行。希望各位喜欢诺基亚、Symbian系统的朋友可以聚在一起重新开发和设计这个曾经为王的系统，让他焕发新生。
+
+Symbian and Nokia phones left us with unforgettable memories of an era. To pay tribute to the joy Nokia and Symbian once brought us, and to reconnect with who we were back then, I am bringing Symbian out of the archives. My goal is to rebuild it on the foundations of S60v5 so that it can run on modern devices or be emulated on other platforms. I hope fellow Nokia and Symbian enthusiasts can come together to develop and redesign this once-dominant operating system, and breathe new life into it.
+
 以标准、通用的 Symbian 系统为基准，结合独立研发与上游开源成果，研究、重建并现代化 Symbian，探索其在 Windows 和 QEMU/ARM32 环境中的运行。
 
 Research, reconstruction and modernization of Symbian based on a standard, general-purpose Symbian system, combining independent work with upstream open-source projects and exploring operation on Windows and QEMU/ARM32.
