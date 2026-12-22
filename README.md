@@ -1,4 +1,4 @@
-# Symbian-Redesign
+# Symbian-Rebuild/Redesign
 
 ## 项目初心 / Why this project exists
 
