@@ -6,10 +6,10 @@ This directory is the module-based catalogue for reviewed results. It mirrors th
 
 | Module | Public material |
 |---|---|
-| [Boot and kernel](system-reconstruction/boot-kernel/) | Published measurements; artifact release pending |
-| [Storage and file systems](system-reconstruction/storage-filesystem/) | Published measurements; artifact release pending |
-| [Loader and runtime](system-reconstruction/loader-runtime/) | Published measurements; artifact release pending |
-| [Graphics and window system](system-reconstruction/graphics-windowing/) | Published measurements; artifact release pending |
+| [Boot and kernel](system-reconstruction/boot-kernel/) | Published measurements and one independent historical source file; guest packages pending |
+| [Storage and file systems](system-reconstruction/storage-filesystem/) | Published measurements and one independent historical source file; guest packages pending |
+| [Loader and runtime](system-reconstruction/loader-runtime/) | Published measurements and one independent historical source file; guest packages pending |
+| [Graphics and window system](system-reconstruction/graphics-windowing/) | Published measurements and one independent historical source file; guest packages pending |
 | [Kernel and foundation-library source](source-reimplementation/kernel-foundation/) | Published measurements; artifact release pending |
 | [Storage and service source](source-reimplementation/storage-services/) | Published measurements; artifact release pending |
 | [Independent E32 tooling](independent-tools/e32-tooling/) | Released checker and synthetic tests (linked) |

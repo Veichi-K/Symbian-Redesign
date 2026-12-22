@@ -29,3 +29,7 @@ SR-068 expects metadata after the data section. A later runtime placed imports a
 可直接复核的独立组件是 [E32 验证器](../../independent/e32-tooling/e32strict/)。按其说明运行的 19 项公开合成测试全部通过。上表工具仅公开测量记录，未提供源码或新增许可。
 
 The separate [E32 validator](../../independent/e32-tooling/e32strict/) passed all 19 public synthetic tests again. The three tools above are documented as observations only. Their source is withheld. This record adds no license grant.
+
+## Source release supplement · 2026-12-22
+
+After the documentation-only release above, the maintainer approved the three historical tool source files and the separate SR-064 graphics bridge ABI header. Their bytes match the accepted hashes. See [boot/kernel](../../results/system-reconstruction/boot-kernel/), [storage](../../results/system-reconstruction/storage-filesystem/), [loader/runtime](../../results/system-reconstruction/loader-runtime/) and [graphics](../../results/system-reconstruction/graphics-windowing/). The source release does not include the private inputs or test corpus. [Explicit license scope](../../LICENSES/LICENSE-GRANTS.md).

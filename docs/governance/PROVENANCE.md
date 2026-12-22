@@ -38,3 +38,7 @@ Never publish internal agent prompts, personal paths, recordings, private corpor
 The [same-day supplement](../devlog/2026-12-22-guest-results.md) reports an additional read-only run on image B. It distinguishes an existing ROM resource from a synthetic resource compiled for the test. Neither resource nor the test program is distributed.
 
 增补只列实测事实与哈希，区分 ROM 既有资源与自建测试资源，未增加授权。
+
+## 2026-12-22 · Four historical independent source components
+
+The maintainer separately approved Apache-2.0 for four verified source files. Original GPT-Codex contributions and the 2026-11-11 review are recorded by task identifier. Their original and released SHA-256 values are identical. They are organized in the [results catalogue](../../results/) with specific test scope and limitations. Original inputs, private acceptance records, newer guest binaries and other candidate materials are not distributed.

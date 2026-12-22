@@ -10,3 +10,6 @@ Project-authored software and textual documentation listed in LICENSES/LICENSE-G
 
 2026-12-22 guest research update
 The measurements acknowledge NeoSymbian, Phorepoc, Nokia and Symbian contributors, the FShell and image codec authors, GCC and QEMU contributors. See docs/upstream/UPSTREAM.md for file-level references. This update distributes observations only and adds no license grant.
+
+
+Independent historical components (SR-032, SR-033, SR-068, SR-064): Copyright 2026 Symbian-Redesign contributors; original GPT-Codex contributions. The four explicitly listed source files are Apache-2.0 per LICENSES/LICENSE-GRANTS.md; other files retain their respective terms.

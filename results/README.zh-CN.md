@@ -6,10 +6,10 @@
 
 | 模块 | 当前公开内容 |
 |---|---|
-| [引导与内核](system-reconstruction/boot-kernel/) | 已公开测量记录；成果文件待按许可发布 |
-| [存储与文件系统](system-reconstruction/storage-filesystem/) | 已公开测量记录；成果文件待按许可发布 |
-| [装载与运行库](system-reconstruction/loader-runtime/) | 已公开测量记录；成果文件待按许可发布 |
-| [图形与窗口系统](system-reconstruction/graphics-windowing/) | 已公开测量记录；成果文件待按许可发布 |
+| [引导与内核](system-reconstruction/boot-kernel/) | 已公开测量记录及一份独立历史源码；新来宾成果包待发布 |
+| [存储与文件系统](system-reconstruction/storage-filesystem/) | 已公开测量记录及一份独立历史源码；新来宾成果包待发布 |
+| [装载与运行库](system-reconstruction/loader-runtime/) | 已公开测量记录及一份独立历史源码；新来宾成果包待发布 |
+| [图形与窗口系统](system-reconstruction/graphics-windowing/) | 已公开测量记录及一份独立历史源码；新来宾成果包待发布 |
 | [内核与底层库源码](source-reimplementation/kernel-foundation/) | 已公开测量记录；成果文件待按许可发布 |
 | [存储与服务源码](source-reimplementation/storage-services/) | 已公开测量记录；成果文件待按许可发布 |
 | [独立 E32 工具](independent-tools/e32-tooling/) | 已公开验证器及合成测试（链接） |

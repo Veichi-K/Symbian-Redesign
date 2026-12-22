@@ -20,6 +20,17 @@ Copyright 2026 the Symbian-Redesign contributors. Licensed under the [Apache Lic
 
 See the component [LICENSE](../independent/e32-tooling/e32strict/LICENSE), [NOTICE](../independent/e32-tooling/e32strict/NOTICE) and [provenance](../independent/e32-tooling/e32strict/PROVENANCE.md). Original technical source bytes remain intact.
 
+## Apache-2.0 — four additional independent historical source files
+
+Effective 2026-12-22, explicitly approved by the maintainer. Copyright 2026 the Symbian-Redesign contributors; original implementation and historical acceptance recorded as GPT-Codex contributions. The [Apache License, Version 2.0](Apache-2.0.txt) applies **only** to these four source files in addition to the eleven E32 checker files above. Source bytes are preserved. This does not license historical inputs, third-party material, other candidate paths or new documentation.
+
+| File | Original and released SHA-256 |
+|---|---|
+| [results/system-reconstruction/boot-kernel/serial-text/serial_text.py](../results/system-reconstruction/boot-kernel/serial-text/serial_text.py) | `799d437e65004fca6d539a79a0d04d415c120a7ec4d2f6a579f1f9387cf35f4e` |
+| [results/system-reconstruction/storage-filesystem/fat16-readback/fat16_readback.py](../results/system-reconstruction/storage-filesystem/fat16-readback/fat16_readback.py) | `ee5e21f6795fb91cb6b6c7861746c0fc0416be9f97b33233f8db1913315afc5a` |
+| [results/system-reconstruction/loader-runtime/e32-relocation/e32_relocation.py](../results/system-reconstruction/loader-runtime/e32-relocation/e32_relocation.py) | `37e2732a31647eacb90141c6c4d66fc899d25725246ccf3982ad7ccaa216c24b` |
+| [results/system-reconstruction/graphics-windowing/bridge-abi/graphics_bridge.h](../results/system-reconstruction/graphics-windowing/bridge-abi/graphics_bridge.h) | `d53a75a978504099141d190f55c0ac6fb7303915a222496cd5597cbaec9845b9` |
+
 ## CC BY 4.0 — original textual documentation
 
 The following project-authored textual content is licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/), with [legal code](CC-BY-4.0.txt). Recommended attribution: “Symbian-Redesign contributors (Veichi-K), [Symbian-Redesign](https://github.com/Veichi-K/Symbian-Redesign), CC BY 4.0”; indicate modifications and retain prior attribution as applicable.

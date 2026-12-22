@@ -63,6 +63,6 @@ Symbian系统、Nokia手机给我们留下了那个时代不可磨灭的记忆�
 
 [贡献指南](../.github/CONTRIBUTING.md) · [公开发布流程](PUBLICATION.md) · [安全报告](../.github/SECURITY.md) · [独立项目声明](governance/DISCLAIMER.md)
 
-本仓库按照来源及具体授权管理许可证。指定的独立 E32 软件采用 Apache-2.0，列明的自研文字采用 CC BY 4.0；不设全仓统一许可证。NeoSymbian/build 和 Phorepoc/symbian-2010 的仓库页面均声明 EPL-1.0；具体内容仍须逐项核验并保留原始版权、许可证和 NOTICE。历史源码、固件和 SDK 的许可与分发条件须分别核实。
+本仓库按照来源及具体授权管理许可证。指定的独立 E32 软件及四份历史自研源码采用 Apache-2.0，列明的自研文字采用 CC BY 4.0；不设全仓统一许可证。NeoSymbian/build 和 Phorepoc/symbian-2010 的仓库页面均声明 EPL-1.0；具体内容仍须逐项核验并保留原始版权、许可证和 NOTICE。历史源码、固件和 SDK 的许可与分发条件须分别核实。
 
 [许可政策](../LICENSE.md) · [授权清单](../LICENSES/LICENSE-GRANTS.md)

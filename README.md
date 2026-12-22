@@ -63,6 +63,6 @@ Contributions and reproducible technical discussion are welcome.
 
 [Contributing](.github/CONTRIBUTING.md) · [Publication workflow](docs/PUBLICATION.md) · [Security](.github/SECURITY.md) · [Disclaimer](docs/governance/DISCLAIMER.md)
 
-Licensing is determined by origin and explicit grants. Apache-2.0 applies to the specified independent E32 software, and CC BY 4.0 to the listed original text. There is no blanket license. NeoSymbian/build and Phorepoc/symbian-2010 declare EPL-1.0 at repository level; each component's actual terms and notices are preserved. Firmware, SDKs and historic source require separate verification.
+Licensing is determined by origin and explicit grants. Apache-2.0 applies to the specified independent E32 software and four historical source components, and CC BY 4.0 to the listed original text. There is no blanket license. NeoSymbian/build and Phorepoc/symbian-2010 declare EPL-1.0 at repository level; each component's actual terms and notices are preserved. Firmware, SDKs and historic source require separate verification.
 
 [License policy](LICENSE.md) · [License register](LICENSES/LICENSE-GRANTS.md)
