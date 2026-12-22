@@ -33,6 +33,8 @@ The following project-authored textual content is licensed under [Creative Commo
 
 Path-only relocation on 2026-12-22: the listed documentation paths have been updated to match the reorganized repository. Existing grants and exclusions are unchanged; the relocation does not extend them to new material.
 
+Language split on 2026-12-22: the previously listed README's Chinese text is presented in `docs/README.zh-CN.md` and the English text remains in `README.md`. Existing grants follow the same previously authorized text; this presentation change does not extend the grants to new materials or screenshots.
+
 ## Exclusions / 排除范围
 
 The CC BY grant is text-only. The historical screenshot `independent/cone-demo/sr046-native-cone.png`, third-party materials, trademarks, fonts, archived Symbian source, NeoSymbian and other upstream code, firmware, SDK, ROM images, third-party license texts and any unlisted files do not acquire either license by this declaration. Applicable third-party terms remain unchanged. Future components require a separate scope declaration.
