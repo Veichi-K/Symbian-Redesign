@@ -14,3 +14,9 @@ This chronology distinguishes the project's independent experimental work from l
 | 2026-12-22 | First curated public batch | Historical evidence and independent host tooling; no full system image or phone release |
 
 中文：2026 年 10 月的 ARM32/SYBORG 实验先于本项目 12 月 18 日开始研究 NeoSymbian。原始报告记载这些日期，但本仓发布于 12 月，不能据此断言早于 NeoSymbian 的实际项目起点或其前身。我们尊重各项目的独立研究与上游贡献。
+
+## 独立宿主工具复核 / Independent host tools
+
+[2026-11-11 的 UART、FAT16 与 E32 工具](devlog/2026-11-11-host-tools.md)于 2026-12-22 复核并公开测量记录。原始 ARM32 工作与后续样本分列。
+
+[UART, FAT16 and E32 tools from 2026-11-11](devlog/2026-11-11-host-tools.md) were rechecked on 2026-12-22. The record separates historical work from later sample tests.

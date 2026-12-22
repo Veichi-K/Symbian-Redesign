@@ -20,3 +20,9 @@ Component-specific ledger: [E32 validator provenance](../../independent/e32-tool
 Each new asset should record: original module/author, historical task/date, source or reproducible recipe, original hash and release hash, upstream URL and fixed revision, modification summary, license identifier and retained notices, actual verification result, remaining limitations, public/private decision, and release commit. For downstream/derived files, include source availability and any required corresponding source information.
 
 Never publish internal agent prompts, personal paths, recordings, private corpora, device identifiers, secrets or third-party binaries without authorization. Own compilation alone does not establish ownership of the input code.
+
+## 2026-12-22 · 独立工具 / Independent tools
+
+[SR-032, SR-033 and SR-068](../devlog/2026-11-11-host-tools.md) record original host-side measurements, acceptance hashes and December checks. The source and inputs remain excluded. The [license register](../../LICENSES/LICENSE-GRANTS.md) is unchanged.
+
+本次只公布独立工具的验收摘要和测试事实。新增日志未列入已有授权，工具源码及输入未随附。

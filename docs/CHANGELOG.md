@@ -20,3 +20,8 @@ Historical dates in development records identify the underlying research, not th
 
 - Approved Apache-2.0 for the eleven listed E32 validator code/test files and CC BY 4.0 for the specified original textual documentation.
 - Added the exact scope, component LICENSE/NOTICE and attribution guidance. No source bytes or historic screenshot changed; upstream, third-party material, firmware and unlisted files are excluded.
+
+## 2026-12-22 — 独立工具复核 / Independent tools
+
+- 公开 [11 月工具的历史摘要与复核边界](devlog/2026-11-11-host-tools.md)。重跑公开 E32 测试，19 项通过。
+- Published [historical tool measurements and a layout limitation](devlog/2026-11-11-host-tools.md). All 19 public E32 tests passed again.
