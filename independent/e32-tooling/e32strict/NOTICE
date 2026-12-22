@@ -1,0 +1,6 @@
+E32 strict-format validator (WB-SRC-008; public research snapshot)
+Copyright 2026 the Symbian-Redesign contributors (Veichi-K).
+
+The independent Python implementation and public synthetic tests listed in the root LICENSE-GRANTS.md are licensed under the Apache License, Version 2.0. See LICENSE. The accepted-source archive identity is retained; the public test harness excludes the private corpus-dependent check. The explanatory documentation is covered by the root CC BY 4.0 designation. No historical Symbian source file or proprietary sample is distributed as part of this component.
+
+Original work developed with WorkBuddy and independently reviewed with OpenAI Codex, accepted 2026-11-18. Technical E32 layout information comes from historical Symbian format references. See PROVENANCE.md.

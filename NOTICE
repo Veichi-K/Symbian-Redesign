@@ -5,3 +5,5 @@ This notice records attribution and provenance boundaries. It does not replace a
 Historical Symbian source and NeoSymbian are separately attributed. QEMU and other toolchain projects retain their respective rights and licenses. The first public research snapshot includes no OEM ROM, historical SDK, upstream source tree or private corpus. Historical screenshots identify an experimental application, not an official Nokia or Symbian release.
 
 Original project work is distinct from upstream contributions. Any future included third-party material must retain all required notices alongside the relevant files.
+
+Project-authored software and textual documentation listed in LICENSE-GRANTS.md have the designated Apache-2.0 and CC BY 4.0 grants respectively, approved by the project maintainer on 2026-12-22. Exclusions remain in force.

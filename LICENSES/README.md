@@ -1,6 +1,6 @@
 # License reference library / 许可证原文库
 
-These standard texts are references for per-component review, **not** a blanket grant over this repository. See [LICENSE.md](../LICENSE.md) and [PROVENANCE.md](../PROVENANCE.md) for scope.
+These standard texts are references for per-component review, **not** a blanket grant over this repository. See [LICENSE.md](../LICENSE.md), [LICENSE-GRANTS.md](../LICENSE-GRANTS.md) and [PROVENANCE.md](../PROVENANCE.md) for scope. Apache-2.0 and CC-BY-4.0 have been designated only for the respective listed independent material.
 
 The unmodified text copies are obtained from the SPDX project's [license-list-data at 8ef412df51e7](https://github.com/spdx/license-list-data/tree/8ef412df51e71cd92dafdf837676973375627222/text). Canonical issuers: [Apache Software Foundation](https://www.apache.org/licenses/LICENSE-2.0), [Creative Commons](https://creativecommons.org/licenses/by/4.0/legalcode.en), [Eclipse Foundation EPL 1.0](https://www.eclipse.org/legal/epl/epl-v10.html) and [EPL 2.0](https://www.eclipse.org/legal/epl-2.0/), [GNU licenses](https://www.gnu.org/licenses/licenses.html) and [GCC Runtime Library Exception](https://www.gnu.org/licenses/gcc-exception-3.1.html). For legal terms consult the authoritative text.
 

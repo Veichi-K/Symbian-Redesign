@@ -15,3 +15,8 @@ Historical dates in development records identify the underlying research, not th
 - Added component-level license policy and standard text library; candidate assignments remain explicit-review decisions.
 - Added upstream revision references, root provenance ledger, acknowledgements and contribution/security/disclaimer guidance.
 - Documented the private-to-public release workflow; no upstream fork or outreach was performed.
+
+## 2026-12-22 — Explicit independent-material license grants
+
+- Approved Apache-2.0 for the eleven listed E32 validator code/test files and CC BY 4.0 for the specified original textual documentation.
+- Added the exact scope, component LICENSE/NOTICE and attribution guidance. No source bytes or historic screenshot changed; upstream, third-party material, firmware and unlisted files are excluded.

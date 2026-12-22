@@ -2,12 +2,12 @@
 
 Symbian-Redesign is a multi-origin research repository. Individual files or clearly identified components may be licensed separately. **No repository-wide license overrides third-party rights.** Standard license texts are in [LICENSES/](LICENSES/README.md).
 
-## Classification and proposed policy / 分类与拟采用方案
+## Classification and active policy / 分类与现行方案
 
 | Material / 内容类别 | Policy / 处理方式 |
 |---|---|
-| Verified original, independently authored software | Proposed Apache-2.0; applies only once explicitly declared for that component by an authorized rightsholder |
-| Original research documents, figures | Proposed CC BY 4.0, subject to rights review; do not automatically include screenshots or third-party images |
+| Verified original, independently authored software | Apache-2.0 for the explicitly listed E32 implementation and public tests; future components require separate declaration |
+| Original research documents, figures | CC BY 4.0 for the listed original text only; screenshots and third-party images excluded |
 | Unmodified historical Symbian source | Preserve its actual file/component license (often EPL-1.0) and notices |
 | Modified/derived historical source | Preserve source provenance and applicable obligations; use EPL-2.0 only if the relevant upstream terms permit and after specific review |
 | NeoSymbian code | Honor the exact upstream file license and retain attribution; distinguish unchanged and modified files |
@@ -16,8 +16,8 @@ Symbian-Redesign is a multi-origin research repository. Individual files or clea
 
 ## Current release / 当前首批
 
-The first publication, commit [3719ff5f](https://github.com/Veichi-K/Symbian-Redesign/commit/3719ff5f620dcc28a60c76a3053aa1e4a3877b1e), includes research summaries, a historical screenshot and independent host-side validator source. This governance update prepares the Apache-2.0 and CC-BY-4.0 categories but does **not** retroactively grant a new license to an unreviewed file or make a blanket licensing assertion. The independent code/document license assignment awaits final explicit confirmation. See the root [provenance ledger](PROVENANCE.md).
+The first publication, commit [3719ff5f](https://github.com/Veichi-K/Symbian-Redesign/commit/3719ff5f620dcc28a60c76a3053aa1e4a3877b1e), includes research summaries, a historical screenshot and independent host-side validator source. On 2026-12-22, the project maintainer approved explicit license grants for the independent E32 software and original text, to the extent of rights held or controlled by the project. The exact scope is the [license register](LICENSE-GRANTS.md), not the whole repository. See the root [provenance ledger](PROVENANCE.md).
 
 The license texts in LICENSES are not declarations on behalf of upstream maintainers. All applicable original notices must be retained. Source-only publication and binary distribution have different obligations; binary releases require an explicit review of corresponding source availability and notices.
 
-中文：先搭建许可制度，具体代码、文档或截图的许可另由相应权利人明确；不擅自统一全仓，不分发权利不明的历史材料。
+中文：负责人已确认仅对清单内 E32 自研软件授予 Apache-2.0、自研文字授予 CC BY 4.0。截图、上游代码、固件、SDK 和来源不清材料不在此授权范围；后续新增成果仍逐项核实和明确许可。

@@ -4,12 +4,14 @@ Publication is organized by provenance, not by build success alone.
 
 | Public material | Origin | Verification | License status |
 |---|---|---|---|
-| `docs/devlog/2026-10-22-SR-013.md` through `2026-10-29-SR-046.md` | Curated summaries of independent historical ARM32 work using historical Symbian/QEMU references | Original report SHA-256 values and scope in each record | Original text, CC BY 4.0 proposed; third-party rights excluded |
-| `independent/e32-tooling/e32strict/` | Independently implemented Python E32 checker; WB-SRC-008 accepted 2026-11-18, source format facts verified against historical E32 layout | Original-source SHA-256 ledger, 19 synthetic tests on 2026-12-22; original 141-image corpus not supplied | Apache-2.0 proposed for verified independent code; final declaration pending |
-| `independent/cone-demo/sr046-native-cone.png` | Historical capture of own test program in real ARM QEMU guest; original S60-Reborn title | Screenshot identity documented in SR-046 | Published evidence; screenshot/font/other possible third-party rights not granted under proposed document license |
-| `README.md`, `SOURCES.md`, `docs/`, governance files | Project-authored curated documentation; links to separately owned third-party resources | Reviewed for references and boundaries | Document license pending |
+| `docs/devlog/2026-10-22-SR-013.md` through `2026-10-29-SR-046.md` | Curated summaries of independent historical ARM32 work using historical Symbian/QEMU references | Original report SHA-256 values and scope in each record | Original listed text, CC BY 4.0; third-party rights excluded |
+| `independent/e32-tooling/e32strict/` | Independently implemented Python E32 checker; WB-SRC-008 accepted 2026-11-18, source format facts verified against historical E32 layout | Original-source SHA-256 ledger, 19 synthetic tests on 2026-12-22; original 141-image corpus not supplied | Apache-2.0 for listed verified independent code and tests |
+| `independent/cone-demo/sr046-native-cone.png` | Historical capture of own test program in real ARM QEMU guest; original S60-Reborn title | Screenshot identity documented in SR-046 | Published evidence; screenshot/font/other possible third-party rights not granted under CC BY 4.0 text license |
+| `README.md`, `SOURCES.md`, `docs/`, governance files | Project-authored curated documentation; links to separately owned third-party resources | Reviewed for references and boundaries | CC BY 4.0 for listed project-authored text |
 | `LICENSES/*.txt` | Standard license text copies, pinned SPDX source | Canonical origins in LICENSES/README.md | Reference texts; not project-specific grants |
 | `UPSTREAMS.lock.tsv` | Verified upstream public commit references | Commit identities checked | Metadata only; not source archive or complete build lock |
+
+Effective grants and explicit exclusions: [LICENSE-GRANTS.md](LICENSE-GRANTS.md).
 
 Component-specific ledger: [E32 validator provenance](independent/e32-tooling/e32strict/PROVENANCE.md).
 

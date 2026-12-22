@@ -42,6 +42,6 @@ We acknowledge the work of the upstream projects. This repository is not a GitHu
 
 ## 许可 / Licensing
 
-本仓库采用按来源分类的许可治理，独立软件与文档拟分别采用 Apache-2.0 和 CC BY 4.0；具体许可仍须明确确认，不设全仓统一许可证。NeoSymbian/build 和 Phorepoc/symbian-2010 的仓库页面均声明 EPL-1.0；具体内容仍须逐项核验并保留原始版权、许可证和 NOTICE。Symbian 源码、固件及 SDK 的许可和分发条件须分别核实。
+本仓库采用按来源分类的许可治理，已明确授权的独立 E32 软件采用 Apache-2.0，指定的项目自研文字采用 CC BY 4.0；具体范围见 [许可清单](LICENSE-GRANTS.md)，不设全仓统一许可证。NeoSymbian/build 和 Phorepoc/symbian-2010 的仓库页面均声明 EPL-1.0；具体内容仍须逐项核验并保留原始版权、许可证和 NOTICE。Symbian 源码、固件及 SDK 的许可和分发条件须分别核实。
 
-The repository uses per-origin licensing governance, with Apache-2.0 for independent software and CC BY 4.0 for original documentation proposed; specific grants require explicit confirmation, and there is no blanket license. NeoSymbian/build and Phorepoc/symbian-2010 each declare EPL-1.0 at repository level; specific materials must be checked individually, with their original copyright, license and NOTICE retained. Symbian source, firmware and SDK distribution terms require separate verification.
+The repository uses per-origin licensing governance, with Apache-2.0 for the specifically designated independent E32 software and CC BY 4.0 for listed original text; see [the license register](LICENSE-GRANTS.md). There is no blanket license. NeoSymbian/build and Phorepoc/symbian-2010 each declare EPL-1.0 at repository level; specific materials must be checked individually, with their original copyright, license and NOTICE retained. Symbian source, firmware and SDK distribution terms require separate verification.
