@@ -10,7 +10,7 @@ These are goals, not claims of working features. Releases should state exact sco
 
 ## 复核后的重点 / Priorities after the 2026-12-22 review
 
-1. 在隔离的只读环境中验证 BAFL 资源加载、Unicode 与缺失资源处理。 / Check BAFL resource loading, Unicode decoding and missing IDs in isolation.
+1. 在已验证的 BAFL 只读路径上检查绝对资源 ID 与语言回退。 / Extend the verified BAFL read path to absolute resource IDs and language fallback.
 2. 定位 CenRep、AppArc 启动时最早的只读拒绝。 / Trace the first read-only error during CenRep and AppArc startup.
 3. 核实可独立分发的测试源码与上游修改所需的许可、归属和对应源码。 / Resolve per-file permissions, notices and corresponding source before distributing tests or patches.
 

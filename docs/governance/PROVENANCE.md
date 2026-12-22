@@ -32,3 +32,9 @@ Never publish internal agent prompts, personal paths, recordings, private corpor
 [Guest measurements](../devlog/2026-12-22-guest-results.md) distinguish eight new runs from eight archived observations. [Component sources](../upstream/UPSTREAM.md) identify original authorship boundaries and adaptations. Images, raw captures, programs, patches and test data are excluded. Neither new development record is listed in the existing license grants.
 
 两篇新日志只发布研究事实。上游实现与本项目改动分别登记，原始数据与代码不随附。已有软件及文字授权范围不变。
+
+### BAFL 增补 / BAFL supplement
+
+The [same-day supplement](../devlog/2026-12-22-guest-results.md) reports an additional read-only run on image B. It distinguishes an existing ROM resource from a synthetic resource compiled for the test. Neither resource nor the test program is distributed.
+
+增补只列实测事实与哈希，区分 ROM 既有资源与自建测试资源，未增加授权。

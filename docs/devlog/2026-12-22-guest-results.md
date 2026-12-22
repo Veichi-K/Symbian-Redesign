@@ -47,7 +47,7 @@ Eight additional runs on A were checked against original serial evidence, both F
 ### 未通过与未测 / Failed and untested
 
 - CenRep 与 AppArc 在 B 的只读环境中返回 -21，未取得配置值或可用的应用注册服务。 / CenRep and AppArc returned -21 on B. Configuration retrieval and application registry readiness remain blocked.
-- BAFL 仅核对构建和资源结构。 / BAFL has build and resource-format evidence only.
+- 首批审查只核对了 BAFL 构建与资源结构，后续运行见文末增补。 / The first review covered the BAFL build and resource structure. See the later runtime supplement below.
 - 未证明持久写入、完整 C++ ABI、任意图片兼容、可交互的 N97/S60 桌面或现代设备适配。 / Persistence, full C++ ABI coverage, arbitrary images, an interactive N97/S60 desktop and modern device support remain open.
 
 ## 复跑输入 / Repeat-run inputs
@@ -66,3 +66,17 @@ Eight additional runs on A were checked against original serial evidence, both F
 | Async IPC | fc41058db9b62d2f7109b7c9b957bce23dc9e8a610f5f513520147793eb01a74 |
 
 仅发布研究事实，未新增许可。 / Research observations only. No new license grant. See the [license register](../../LICENSES/LICENSE-GRANTS.md).
+
+## 同日增补 · BAFL 只读资源 / Later on 22 December · BAFL resource reads
+
+首批八次复跑结束后，另一次独立只读复跑补齐了 BAFL 的运行证据。镜像 B 从 ROM 资源中读取版本 4 的签名，链接值 0x5e029001，偏移 0x5e029000。对一个 58 字节的合成资源文件，读取到数值 0x12345678、标志 0x45ab，以及解压后 10 个 UTF-16 码元，FNV 0xe3b66fc0。缺失的相对资源 ID 3 返回 -1，程序回到命令行。
+
+After the initial eight repeat runs, a separate read-only repeat on B verified a version-4 ROM resource signature and the numeric fields and compressed Unicode text of a 58-byte test resource. The ten UTF-16 code units produced FNV 0xe3b66fc0. Missing relative resource ID 3 returned -1 and control returned to the shell. The host verified both input hashes after capture.
+
+| Input | SHA-256 |
+|---|---|
+| Additional raw disk | 5c1c0ace0c42e035e50ef56f8c52f8aec71a4999e16af5a49bf513044c1fef7e |
+| E32 test program | 66eef873694a614cb3664f978e287b09dd2c54df701c97de8289f5df6da24441 |
+| Synthetic resource | becd72fe644d47c278783626f15dc01782d9f820b8f5a6bca770d9128df4722e |
+
+绝对资源 ID、语言回退、应用注册和写入仍未验证。 / Absolute resource IDs, language fallback, application registration and writes remain unverified. This supplement adds no software, resources or license grants.

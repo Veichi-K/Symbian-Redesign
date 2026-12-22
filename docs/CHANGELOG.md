@@ -30,3 +30,8 @@ Historical dates in development records identify the underlying research, not th
 
 - [八项复跑与八组历史观测](devlog/2026-12-22-guest-results.md)分列两个镜像，记录只读限制及服务失败。
 - Published [eight repeat runs and eight archived observations](devlog/2026-12-22-guest-results.md) with image and disk identities, service failures and [component provenance](upstream/UPSTREAM.md). No code or system images were added.
+
+## 2026-12-22 — BAFL 只读增补 / Additional BAFL run
+
+- 在首批八次复跑后，补记签名、数值、压缩 Unicode 和缺失相对 ID 的真实读回。
+- Added a [separate guest run](devlog/2026-12-22-guest-results.md) for resource signatures, numeric fields, compressed Unicode and a missing relative ID.
