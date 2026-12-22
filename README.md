@@ -10,7 +10,21 @@ Research, reconstruction and modernization of Symbian based on a standard, gener
 
 The project is in a research and reconstruction phase. This repository will gradually include curated independent work and materials related to upstream projects. The project goals do not imply that boot or compatibility has been verified.
 
+## 首批公开成果 / Initial public research snapshot
+
+- [研究时间线 / Development history](docs/HISTORY.md)
+- [架构 / Architecture](docs/ARCHITECTURE.md) · [路线图 / Roadmap](docs/ROADMAP.md)
+- [独立 E32 严格格式验证器 / E32 strict-format validator](independent/e32-tooling/e32strict/)
+- [原生 CONE 真实客体界面 / Native CONE milestone](docs/devlog/2026-10-29-SR-046.md)
+- [更新日志 / Changelog](CHANGELOG.md) · [许可边界 / Licensing notes](LICENSE.md)
+
+历史实验始于 2026-10-20；2026-12-18 开始研究 NeoSymbian 作为现代化参考。历史原始记录与后续上游路线分别标记；不宣称先于其他项目的实际起点。当前仅发布经审查的研究记录和宿主工具，并非完整可运行系统。
+
+Historical experiments started on 2026-10-20; NeoSymbian was evaluated as a modernization reference beginning on 2026-12-18. Historical results and upstream-based work are identified separately. No claim of priority over other projects is made.
+
 ## 上游与致谢 / Upstream and attribution
+
+[NeoSymbian/kernel](https://github.com/NeoSymbian/kernel)
 
 [NeoSymbian/build](https://github.com/NeoSymbian/build)
 
