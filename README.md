@@ -22,7 +22,7 @@ The project is in a research and reconstruction phase. This repository will grad
 - [架构 / Architecture](docs/ARCHITECTURE.md) · [路线图 / Roadmap](docs/ROADMAP.md)
 - [独立 E32 严格格式验证器 / E32 strict-format validator](independent/e32-tooling/e32strict/)
 - [原生 CONE 真实客体界面 / Native CONE milestone](docs/devlog/2026-10-29-SR-046.md)
-- [更新日志 / Changelog](CHANGELOG.md) · [许可边界 / Licensing notes](LICENSE.md)
+- [更新日志 / Changelog](docs/CHANGELOG.md) · [许可边界 / Licensing notes](LICENSE.md)
 
 历史实验始于 2026-10-20；2026-12-18 开始研究 NeoSymbian 作为现代化参考。历史原始记录与后续上游路线分别标记；不宣称先于其他项目的实际起点。当前仅发布经审查的研究记录和宿主工具，并非完整可运行系统。
 
@@ -30,9 +30,17 @@ Historical experiments started on 2026-10-20; NeoSymbian was evaluated as a mode
 
 ## 公开项目治理 / Project governance
 
-[许可与许可证原文 / License policy](LICENSE.md) · [来源台账 / Provenance](PROVENANCE.md) · [上游关系 / Upstream](UPSTREAM.md) · [致谢 / Acknowledgements](ACKNOWLEDGEMENTS.md)
+[许可与许可证原文 / License policy](LICENSE.md) · [来源台账 / Provenance](docs/governance/PROVENANCE.md) · [上游关系 / Upstream](docs/upstream/UPSTREAM.md) · [致谢 / Acknowledgements](docs/governance/ACKNOWLEDGEMENTS.md)
 
-[贡献指南 / Contributing](CONTRIBUTING.md) · [公开发布流程 / Publication workflow](docs/PUBLICATION.md) · [安全报告 / Security](SECURITY.md) · [独立项目声明 / Disclaimer](DISCLAIMER.md)
+[贡献指南 / Contributing](.github/CONTRIBUTING.md) · [公开发布流程 / Publication workflow](docs/PUBLICATION.md) · [安全报告 / Security](.github/SECURITY.md) · [独立项目声明 / Disclaimer](docs/governance/DISCLAIMER.md)
+
+## 仓库目录 / Repository layout
+
+- [docs/](docs/) — 研究记录、技术架构与项目治理 / Research records, architecture and governance
+- [docs/upstream/](docs/upstream/) — 来源、上游项目及固定版本 / Sources, upstream relationships and pinned revisions
+- [LICENSES/](LICENSES/) — 许可证原文及明确授权范围 / License texts and explicit grants
+- [independent/](independent/) — 独立研发成果 / Independent research and software
+- [.github/](.github/) — 贡献与安全报告规则 / Contribution and security policies
 
 ## 上游与致谢 / Upstream and attribution
 
@@ -48,6 +56,6 @@ We acknowledge the work of the upstream projects. This repository is not a GitHu
 
 ## 许可 / Licensing
 
-本仓库采用按来源分类的许可治理，已明确授权的独立 E32 软件采用 Apache-2.0，指定的项目自研文字采用 CC BY 4.0；具体范围见 [许可清单](LICENSE-GRANTS.md)，不设全仓统一许可证。NeoSymbian/build 和 Phorepoc/symbian-2010 的仓库页面均声明 EPL-1.0；具体内容仍须逐项核验并保留原始版权、许可证和 NOTICE。Symbian 源码、固件及 SDK 的许可和分发条件须分别核实。
+本仓库采用按来源分类的许可治理，已明确授权的独立 E32 软件采用 Apache-2.0，指定的项目自研文字采用 CC BY 4.0；具体范围见 [许可清单](LICENSES/LICENSE-GRANTS.md)，不设全仓统一许可证。NeoSymbian/build 和 Phorepoc/symbian-2010 的仓库页面均声明 EPL-1.0；具体内容仍须逐项核验并保留原始版权、许可证和 NOTICE。Symbian 源码、固件及 SDK 的许可和分发条件须分别核实。
 
-The repository uses per-origin licensing governance, with Apache-2.0 for the specifically designated independent E32 software and CC BY 4.0 for listed original text; see [the license register](LICENSE-GRANTS.md). There is no blanket license. NeoSymbian/build and Phorepoc/symbian-2010 each declare EPL-1.0 at repository level; specific materials must be checked individually, with their original copyright, license and NOTICE retained. Symbian source, firmware and SDK distribution terms require separate verification.
+The repository uses per-origin licensing governance, with Apache-2.0 for the specifically designated independent E32 software and CC BY 4.0 for listed original text; see [the license register](LICENSES/LICENSE-GRANTS.md). There is no blanket license. NeoSymbian/build and Phorepoc/symbian-2010 each declare EPL-1.0 at repository level; specific materials must be checked individually, with their original copyright, license and NOTICE retained. Symbian source, firmware and SDK distribution terms require separate verification.

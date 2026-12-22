@@ -2,7 +2,7 @@
 
 ## 2026-12-22 — Initial curated research publication
 
-- Added bilingual [development history](docs/HISTORY.md), [architecture](docs/ARCHITECTURE.md) and [roadmap](docs/ROADMAP.md).
+- Added bilingual [development history](HISTORY.md), [architecture](ARCHITECTURE.md) and [roadmap](ROADMAP.md).
 - Published four retrospective development records, the historical native CONE screenshot, and an accepted E32 strict-format validator source snapshot with synthetic tests.
 - Checked all original source hashes against the historical acceptance certificate; reran 19 synthetic cases successfully.
 - Retained private materials and excluded proprietary images, SDK, corpus and internal logs.
@@ -13,7 +13,7 @@ Historical dates in development records identify the underlying research, not th
 ## 2026-12-22 — Governance setup
 
 - Added component-level license policy and standard text library; candidate assignments remain explicit-review decisions.
-- Added upstream revision references, root provenance ledger, acknowledgements and contribution/security/disclaimer guidance.
+- Added upstream revision references, provenance ledger, acknowledgements and contribution/security/disclaimer guidance.
 - Documented the private-to-public release workflow; no upstream fork or outreach was performed.
 
 ## 2026-12-22 — Explicit independent-material license grants

@@ -13,7 +13,7 @@ Welcome to discussions about general-purpose Symbian modernization, reproducible
 - [ ] Tests actually run, expected result and failures/remaining limits documented
 - [ ] No firmware, SDK, secrets, private files or unauthorized binary assets
 - [ ] No misleading claims that a host check proves guest execution
-- [ ] Public documentation and CHANGELOG updated if accepted
+- [ ] Public documentation and docs/CHANGELOG.md updated if accepted
 
 Contributions are reviewed before merge. Do not assume one license applies to the entire repository; discuss the applicable license explicitly before including a new contribution. Submit only material you have the right to share.
 

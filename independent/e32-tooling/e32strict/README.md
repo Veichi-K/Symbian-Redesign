@@ -22,10 +22,10 @@ PowerShell: `$env:PYTHONPATH = "src"` before running the CLI. Provide only image
 
 ## Provenance / 来源
 
-Independent Python implementation; format field layout was checked against the historical Symbian E32ImageHeaderV and CRC behavior against independently tested format calculations. See [SOURCES](../../../SOURCES.md). No upstream source files, ROM images, SDK or proprietary sample corpus are included. The original acceptance report and private file paths are retained in the internal archive; original file hashes are recorded in [PROVENANCE.md](PROVENANCE.md).
+Independent Python implementation; format field layout was checked against the historical Symbian E32ImageHeaderV and CRC behavior against independently tested format calculations. See [SOURCES](../../../docs/upstream/SOURCES.md). No upstream source files, ROM images, SDK or proprietary sample corpus are included. The original acceptance report and private file paths are retained in the internal archive; original file hashes are recorded in [PROVENANCE.md](PROVENANCE.md).
 
 See the repository's [licensing note](../../../LICENSE.md) for current publication status.
 
 ## License / 许可
 
-The eleven Python implementation and public synthetic test files listed in [LICENSE-GRANTS.md](../../../LICENSE-GRANTS.md) are licensed under [Apache-2.0](LICENSE). The project-authored README and provenance text are CC BY 4.0. See [NOTICE](NOTICE). No sample corpus, upstream source, ROM or firmware is licensed by this declaration.
+The eleven Python implementation and public synthetic test files listed in [LICENSE-GRANTS.md](../../../LICENSES/LICENSE-GRANTS.md) are licensed under [Apache-2.0](LICENSE). The project-authored README and provenance text are CC BY 4.0. See [NOTICE](NOTICE). No sample corpus, upstream source, ROM or firmware is licensed by this declaration.

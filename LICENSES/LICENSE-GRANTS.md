@@ -4,7 +4,7 @@ Effective 2026-12-22, the maintainer of Symbian-Redesign (Veichi-K) approves the
 
 ## Apache-2.0 — independent software
 
-Copyright 2026 the Symbian-Redesign contributors. Licensed under the [Apache License, Version 2.0](LICENSES/Apache-2.0.txt). The grant applies to these eleven Python source/test files as released in the current public E32 component:
+Copyright 2026 the Symbian-Redesign contributors. Licensed under the [Apache License, Version 2.0](Apache-2.0.txt). The grant applies to these eleven Python source/test files as released in the current public E32 component:
 
 - `independent/e32-tooling/e32strict/src/e32strict/__init__.py`
 - `independent/e32-tooling/e32strict/src/e32strict/__main__.py`
@@ -18,18 +18,20 @@ Copyright 2026 the Symbian-Redesign contributors. Licensed under the [Apache Lic
 - `independent/e32-tooling/e32strict/tests/fixtures/build.py`
 - `independent/e32-tooling/e32strict/tests/test_e32strict.py` (public synthetic-only adaptation)
 
-See the component [LICENSE](independent/e32-tooling/e32strict/LICENSE), [NOTICE](independent/e32-tooling/e32strict/NOTICE) and [provenance](independent/e32-tooling/e32strict/PROVENANCE.md). Original technical source bytes remain intact.
+See the component [LICENSE](../independent/e32-tooling/e32strict/LICENSE), [NOTICE](../independent/e32-tooling/e32strict/NOTICE) and [provenance](../independent/e32-tooling/e32strict/PROVENANCE.md). Original technical source bytes remain intact.
 
 ## CC BY 4.0 — original textual documentation
 
-The following project-authored textual content is licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/), with [legal code](LICENSES/CC-BY-4.0.txt). Recommended attribution: “Symbian-Redesign contributors (Veichi-K), [Symbian-Redesign](https://github.com/Veichi-K/Symbian-Redesign), CC BY 4.0”; indicate modifications and retain prior attribution as applicable.
+The following project-authored textual content is licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/), with [legal code](CC-BY-4.0.txt). Recommended attribution: “Symbian-Redesign contributors (Veichi-K), [Symbian-Redesign](https://github.com/Veichi-K/Symbian-Redesign), CC BY 4.0”; indicate modifications and retain prior attribution as applicable.
 
-- `README.md`, `SOURCES.md`, `CHANGELOG.md`, `LICENSE.md`, `LICENSE-GRANTS.md`
-- `UPSTREAM.md`, `PROVENANCE.md`, `ACKNOWLEDGEMENTS.md`, `NOTICE`, `CONTRIBUTING.md`, `SECURITY.md`, `DISCLAIMER.md`
+- `README.md`, `docs/upstream/SOURCES.md`, `docs/CHANGELOG.md`, `LICENSE.md`, `LICENSES/LICENSE-GRANTS.md`
+- `docs/upstream/UPSTREAM.md`, `docs/governance/PROVENANCE.md`, `docs/governance/ACKNOWLEDGEMENTS.md`, `NOTICE`, `.github/CONTRIBUTING.md`, `.github/SECURITY.md`, `docs/governance/DISCLAIMER.md`
 - `LICENSES/README.md` (project-authored explanatory text only)
 - `docs/HISTORY.md`, `docs/ARCHITECTURE.md`, `docs/ROADMAP.md`, `docs/PUBLICATION.md`
 - `docs/devlog/2026-10-22-SR-013.md`, `docs/devlog/2026-10-25-SR-026.md`, `docs/devlog/2026-10-26-SR-027.md`, `docs/devlog/2026-10-29-SR-046.md`
 - `independent/e32-tooling/e32strict/README.md`, `independent/e32-tooling/e32strict/PROVENANCE.md`, and project-authored component `NOTICE`
+
+Path-only relocation on 2026-12-22: the listed documentation paths have been updated to match the reorganized repository. Existing grants and exclusions are unchanged; the relocation does not extend them to new material.
 
 ## Exclusions / 排除范围
 

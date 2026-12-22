@@ -16,7 +16,7 @@ Symbian-Redesign is a multi-origin research repository. Individual files or clea
 
 ## Current release / 当前首批
 
-The first publication, commit [3719ff5f](https://github.com/Veichi-K/Symbian-Redesign/commit/3719ff5f620dcc28a60c76a3053aa1e4a3877b1e), includes research summaries, a historical screenshot and independent host-side validator source. On 2026-12-22, the project maintainer approved explicit license grants for the independent E32 software and original text, to the extent of rights held or controlled by the project. The exact scope is the [license register](LICENSE-GRANTS.md), not the whole repository. See the root [provenance ledger](PROVENANCE.md).
+The first publication, commit [3719ff5f](https://github.com/Veichi-K/Symbian-Redesign/commit/3719ff5f620dcc28a60c76a3053aa1e4a3877b1e), includes research summaries, a historical screenshot and independent host-side validator source. On 2026-12-22, the project maintainer approved explicit license grants for the independent E32 software and original text, to the extent of rights held or controlled by the project. The exact scope is the [license register](LICENSES/LICENSE-GRANTS.md), not the whole repository. See the [provenance ledger](docs/governance/PROVENANCE.md).
 
 The license texts in LICENSES are not declarations on behalf of upstream maintainers. All applicable original notices must be retained. Source-only publication and binary distribution have different obligations; binary releases require an explicit review of corresponding source availability and notices.
 
