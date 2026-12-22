@@ -2,7 +2,7 @@
   <h1>Symbian-Rebuild/Redesign</h1>
   <p><strong>让 Symbian 在现代设备上焕发新生。</strong></p>
   <p><a href="../README.md">English</a> · <strong>简体中文</strong></p>
-  <p><a href="#项目状态">项目进展</a> · <a href="HISTORY.md">研究时间线</a> · <a href="ROADMAP.md">路线图</a> · <a href="CHANGELOG.md">更新日志</a> · <a href="../.github/CONTRIBUTING.md">贡献指南</a></p>
+  <p><a href="#项目状态">项目进展</a> · <a href="../results/README.zh-CN.md">正式成果</a> · <a href="HISTORY.md">研究时间线</a> · <a href="ROADMAP.md">路线图</a> · <a href="CHANGELOG.md">更新日志</a> · <a href="../.github/CONTRIBUTING.md">贡献指南</a></p>
 </div>
 
 ## 项目初心
@@ -27,6 +27,7 @@ Symbian系统、Nokia手机给我们留下了那个时代不可磨灭的记忆�
 
 ## 研究与成果
 
+- [按模块查阅正式成果](../results/README.zh-CN.md)
 - [研发时间线](HISTORY.md)
 - [架构](ARCHITECTURE.md) · [路线图](ROADMAP.md)
 - [独立 E32 严格格式验证器](../independent/e32-tooling/e32strict/)
@@ -41,6 +42,7 @@ Symbian系统、Nokia手机给我们留下了那个时代不可磨灭的记忆�
 |---|---|
 | [docs/](./) | 研究记录、技术架构与项目治理 |
 | [docs/upstream/](upstream/) | 来源、上游项目及固定版本 |
+| [results/](../results/README.zh-CN.md) | 按模块分类的正式成果及公开状态 |
 | [independent/](../independent/) | 独立研发成果 |
 | [LICENSES/](../LICENSES/) | 许可证原文及明确授权范围 |
 | [.github/](../.github/) | 贡献与安全报告规则 |

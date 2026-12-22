@@ -1,0 +1,17 @@
+# 正式研究成果
+
+[English](README.md) · [简体中文](README.zh-CN.md) · [项目首页](../docs/README.zh-CN.md)
+
+本目录按本地正式成果的模块分类建立公开目录。已验收不等于已公开：各模块区分实测记录和已经可以取得的源代码。后续将通过权利审查的源码、构建脚本、测试与证据分别存放到所属模块，并保留来源与具体许可证。此处不复制内部路径、未获许可的原始资料或镜像。
+
+| 模块 | 当前公开内容 |
+|---|---|
+| [引导与内核](system-reconstruction/boot-kernel/) | 已公开测量记录；成果文件待按许可发布 |
+| [存储与文件系统](system-reconstruction/storage-filesystem/) | 已公开测量记录；成果文件待按许可发布 |
+| [装载与运行库](system-reconstruction/loader-runtime/) | 已公开测量记录；成果文件待按许可发布 |
+| [图形与窗口系统](system-reconstruction/graphics-windowing/) | 已公开测量记录；成果文件待按许可发布 |
+| [内核与底层库源码](source-reimplementation/kernel-foundation/) | 已公开测量记录；成果文件待按许可发布 |
+| [存储与服务源码](source-reimplementation/storage-services/) | 已公开测量记录；成果文件待按许可发布 |
+| [独立 E32 工具](independent-tools/e32-tooling/) | 已公开验证器及合成测试（链接） |
+
+[公开发布流程](../docs/PUBLICATION.md) · [授权清单](../LICENSES/LICENSE-GRANTS.md) · [来源台账](../docs/governance/PROVENANCE.md)。当前未分发完整操作系统或手机固件。

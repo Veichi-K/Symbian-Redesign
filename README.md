@@ -2,7 +2,7 @@
   <h1>Symbian-Rebuild/Redesign</h1>
   <p><strong>Bringing Symbian back to life for modern devices.</strong></p>
   <p><strong>English</strong> · <a href="docs/README.zh-CN.md">简体中文</a></p>
-  <p><a href="#project-status">Progress</a> · <a href="docs/HISTORY.md">Research</a> · <a href="docs/ROADMAP.md">Roadmap</a> · <a href="docs/CHANGELOG.md">Changelog</a> · <a href=".github/CONTRIBUTING.md">Contributing</a></p>
+  <p><a href="#project-status">Progress</a> · <a href="results/">Results</a> · <a href="docs/HISTORY.md">Research</a> · <a href="docs/ROADMAP.md">Roadmap</a> · <a href="docs/CHANGELOG.md">Changelog</a> · <a href=".github/CONTRIBUTING.md">Contributing</a></p>
 </div>
 
 ## Why this project exists
@@ -27,6 +27,7 @@ In a specific QEMU configuration, an ARM64 kernel reached file services and a sh
 
 ## Research and results
 
+- [Formal results by module](results/)
 - [Development history](docs/HISTORY.md)
 - [Architecture](docs/ARCHITECTURE.md) · [Roadmap](docs/ROADMAP.md)
 - [Independent E32 strict-format validator](independent/e32-tooling/e32strict/)
@@ -41,6 +42,7 @@ Historical experiments started on October 20, 2026; NeoSymbian was evaluated as 
 |---|---|
 | [docs/](docs/) | Research, architecture and governance |
 | [docs/upstream/](docs/upstream/) | Sources, upstream relationships and pinned revisions |
+| [results/](results/) | Reviewed results by module and release status |
 | [independent/](independent/) | Independent research and software |
 | [LICENSES/](LICENSES/) | License texts and explicit grants |
 | [.github/](.github/) | Contribution and security policies |
