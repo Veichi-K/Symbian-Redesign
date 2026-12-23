@@ -16,8 +16,9 @@ Our work combines independent research and upstream open-source development to m
 
 > **Experimental research project.** Not yet a complete operating system or a downloadable phone firmware.
 
-In a specific QEMU configuration, an ARM64 kernel reached file services and a shell and ran ARM32 E32 programs. Eight read-only repeat runs covered media reporting, C++ exceptions, asynchronous IPC, graphics and codecs, memory streams and XML. CenRep and AppArc remain blocked. A full desktop and modern device support remain unverified.
+In QEMU, an ARM64 kernel runs ARM32 E32 clients. A touch-driven home view opens files, system information and images in one process. A separate test switched focus between two applications and verified voluntary exit. Configuration errors remain. A full desktop, network connectivity and modern hardware support are unverified.
 
+- [Native app results and six measurement tables](results/README.md) · [Review method](docs/devlog/2026-12-23-native-apps.md)
 - [Guest measurements and input hashes](docs/devlog/2026-12-22-guest-results.md)
 - [Independent host tool review](docs/devlog/2026-11-11-host-tools.md)
 

@@ -12,6 +12,19 @@
 | [图形与窗口系统](system-reconstruction/graphics-windowing/) | 已公开测量记录及一份独立历史源码；新来宾成果包待发布 |
 | [内核与底层库源码](source-reimplementation/kernel-foundation/) | 已公开测量记录；成果文件待按许可发布 |
 | [存储与服务源码](source-reimplementation/storage-services/) | 已公开测量记录；成果文件待按许可发布 |
+| [设备驱动与通信](system-reconstruction/device-communication/) | 已核实测数据与输入摘要 |
+| [系统界面与应用](system-reconstruction/system-ui/) | 已核实测数据与输入摘要 |
 | [独立 E32 工具](independent-tools/e32-tooling/) | 已公开验证器及合成测试（链接） |
 
 [公开发布流程](../docs/PUBLICATION.md) · [授权清单](../LICENSES/LICENSE-GRANTS.md) · [来源台账](../docs/governance/PROVENANCE.md)。当前未分发完整操作系统或手机固件。
+
+## 2026-12-23 · 原生应用与系统服务实测
+
+[方法与范围](../docs/devlog/2026-12-23-native-apps.md)。下列六份 TSV 共 19 条实测记录，含预期失败对照。每行记录内核、原盘及程序的 SHA-256。
+
+- [引导与内核](system-reconstruction/boot-kernel/measurements-2026-12-23.tsv) · 1
+- [内核与底层库源码](source-reimplementation/kernel-foundation/measurements-2026-12-23.tsv) · 2
+- [图形与窗口系统](system-reconstruction/graphics-windowing/measurements-2026-12-23.tsv) · 2
+- [设备驱动与通信](system-reconstruction/device-communication/measurements-2026-12-23.tsv) · 8
+- [系统界面与应用](system-reconstruction/system-ui/measurements-2026-12-23.tsv) · 5
+- [存储与文件系统](system-reconstruction/storage-filesystem/measurements-2026-12-23.tsv) · 1

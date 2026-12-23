@@ -1,0 +1,22 @@
+# Devices and communication
+
+[Results catalogue](../../README.md) · [简体中文](../../README.zh-CN.md)
+
+## Native guest observations · 2026-12-23
+
+The startup comparison used the same disk with two different images. An access denial does not establish that a file or device is missing. The isolated service remained pending until the guest was discarded. No network adapter or traffic was involved.
+
+| Scenario | Observed result |
+|---|---|
+| Keyboard only | Keyboard present, no digitiser. The pointer wait ended with −33, as expected for this control. |
+| Keyboard and tablet | A key, pointer down and up, focus change and B key. Digitiser 539×1079. |
+| No input | No pointer or keyboard detected. No event injected. The menu left cleanly. |
+| Tablet | Three selections. The guest reported a pointer and no keyboard. |
+| Startup comparison | Connection returned −21 after 14000 μs. The startup process panicked with −21. Only error propagation was demonstrated. |
+| Startup baseline | Connection attempt timed out with −33 after 6016500 μs. Access denied on ten Z paths and eight C paths. |
+| Service absent | Session connection −1. The diagnostic reported exit 2 and the guest recorded exit 2. |
+| Isolated service | Connect and status returned 0 with a 20-byte reply. Link down, no bearer, IP 0.0.0.0. Probe −46, configuration −21, client exit 2. |
+
+[Machine-readable measurements and SHA-256 identities](measurements-2026-12-23.tsv) · [Method and limits](../../../docs/devlog/2026-12-23-native-apps.md) · [License register](../../../LICENSES/LICENSE-GRANTS.md)
+
+Only measurements are published for this review. Programs, patches, system images and raw captures remain outside the release.

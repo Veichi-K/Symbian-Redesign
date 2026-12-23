@@ -1,0 +1,19 @@
+# System UI and applications
+
+[Results catalogue](../../README.md) · [简体中文](../../README.zh-CN.md)
+
+## Native guest observations · 2026-12-23
+
+The launcher and the focus test used separate processes. The integrated navigation example used one process. These runs do not establish general application compatibility or a complete desktop.
+
+| Scenario | Observed result |
+|---|---|
+| App discovery | The test launcher started a registered test process and observed exit reason 0. The repository service also logged −39. |
+| No touch | Restoration timed out with −33. Both test apps exited voluntarily, each with reason 0. The controller timed out. |
+| Focus cycle | Focus IDs 4 → 5 → 4. Five stable samples after restoration. Both test processes exited with reason 0. |
+| Status panel | 17 touches, 18 states, 846 pixel samples. C, E and Z enumerated. E returned −20. C reported 0x104 on a host read-only volume. |
+| Integrated shell | 36 touches, 37 redraws, 1761 pixel samples, three decodes and two error cases. The initial comparison failed on three dynamic rows. |
+
+[Machine-readable measurements and SHA-256 identities](measurements-2026-12-23.tsv) · [Method and limits](../../../docs/devlog/2026-12-23-native-apps.md) · [License register](../../../LICENSES/LICENSE-GRANTS.md)
+
+Only measurements are published for this review. Programs, patches, system images and raw captures remain outside the release.

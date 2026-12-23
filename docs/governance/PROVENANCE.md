@@ -42,3 +42,7 @@ The [same-day supplement](../devlog/2026-12-22-guest-results.md) reports an addi
 ## 2026-12-22 · Four historical independent source components
 
 The maintainer separately approved Apache-2.0 for four verified source files. Original GPT-Codex contributions and the 2026-11-11 review are recorded by task identifier. Their original and released SHA-256 values are identical. They are organized in the [results catalogue](../../results/) with specific test scope and limitations. Original inputs, private acceptance records, newer guest binaries and other candidate materials are not distributed.
+
+## 2026-12-23 · Native guest observations
+
+The [six module tables](../../results/README.md) and [review notes](../devlog/2026-12-23-native-apps.md) publish original measurements. The clients used the [fixed build and kernel](../upstream/UPSTREAMS.lock.tsv). Input capability work was based on [virtio_input.cpp](https://github.com/NeoSymbian/kernel/blob/6bbd51cbbd4b2b326beeb49065fb71ebefb9e809/baseport/arm64/virt_assp/virtio_input.cpp). Local service observations used a diagnostic variant of [NeoNet](https://github.com/NeoSymbian/neohw/blob/360e3efa3c939a47a8c6137e63fb60ce1a0aaf56/symbian/neonet/src/lib.rs). Both source files carry Apache-2.0 identifiers. Neither the source nor the changes are included here. The [existing grants](../../LICENSES/LICENSE-GRANTS.md) are unchanged.

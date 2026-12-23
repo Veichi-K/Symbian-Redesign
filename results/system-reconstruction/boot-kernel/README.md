@@ -15,3 +15,15 @@ Two-image ARM64 boot baseline; both reached file services and a command shell. H
 - Copyright 2026 Symbian-Redesign contributors; [Apache-2.0](../../../LICENSES/Apache-2.0.txt), see [explicit grant](../../../LICENSES/LICENSE-GRANTS.md). The source bytes are unchanged; no private input images or test corpora are included.
 
 For future additions, organize by reviewed result and include its provenance, applicable license, build/test instructions and verification status. [License register](../../../LICENSES/LICENSE-GRANTS.md).
+
+## Native guest observations · 2026-12-23
+
+HAL reported a 15625 μs system tick, 1000 μs nano tick and 62.5 MHz fast counter. The fast deltas of 11291562 and 35813813 disagree with elapsed UTC after conversion. Use the named clock for each measurement.
+
+| Scenario | Observed result |
+|---|---|
+| Timer | Requests of 100000 and 400000 μs gave UTC differences of 110250 and 406250 μs, and 110 and 406 nano ticks. |
+
+[Machine-readable measurements and SHA-256 identities](measurements-2026-12-23.tsv) · [Method and limits](../../../docs/devlog/2026-12-23-native-apps.md) · [License register](../../../LICENSES/LICENSE-GRANTS.md)
+
+Only measurements are published for this review. Programs, patches, system images and raw captures remain outside the release.

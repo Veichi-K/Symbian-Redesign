@@ -15,3 +15,9 @@ These are goals, not claims of working features. Releases should state exact sco
 3. 核实可独立分发的测试源码与上游修改所需的许可、归属和对应源码。 / Resolve per-file permissions, notices and corresponding source before distributing tests or patches.
 
 [已测范围与限制 / Tested scope and limitations](devlog/2026-12-22-guest-results.md)
+
+## 2026-12-23 · Next checks / 后续验证
+
+Validate typed input against actual character events, check local message queue cleanup under timeout and reconcile host read-only settings with guest volume attributes. [Recorded results](../results/).
+
+后续将分别核对字符事件、消息队列超时回收及只读卷属性。现有界面观测限定在固定虚拟机中。

@@ -1,0 +1,2 @@
+scenario	scope	image_sha256	raw_disk_sha256	program_sha256	capture_seconds	qemu_rc	observation
+timer	two-samples	0fb028934dc8f1f60cbc51479723efdda149f347940c696a184ac9a69ac6a30c	2b68aff03a608348e9725d59d943a148a673ab39250d27962e6a20e3f9316ef9	stclock.exe=6345de412fd187ffa3adbab984a2987decb3134c25ba82d6cf7cb4ccee67689f	30.309	0	Requests of 100000 and 400000 μs gave UTC differences of 110250 and 406250 μs, and 110 and 406 nano ticks.

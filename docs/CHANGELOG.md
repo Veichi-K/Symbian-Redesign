@@ -1,5 +1,11 @@
 # Changelog / 变更日志
 
+## 2026-12-23 — Native guest measurements
+
+Published [19 observations across six modules](../results/) and the [review method](devlog/2026-12-23-native-apps.md). The release separates successful paths, expected refusals and unverified capabilities. No new software or images were released.
+
+新增六个模块的测量表与复核记录，区分正常路径、预期拒绝和未验范围。未新增源码或镜像。
+
 ## 2026-12-22 — Initial curated research publication
 
 - Added bilingual [development history](HISTORY.md), [architecture](ARCHITECTURE.md) and [roadmap](ROADMAP.md).

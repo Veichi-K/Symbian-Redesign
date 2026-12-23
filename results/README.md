@@ -12,6 +12,19 @@ This directory is the module-based catalogue for reviewed results. It mirrors th
 | [Graphics and window system](system-reconstruction/graphics-windowing/) | Published measurements and one independent historical source file; guest packages pending |
 | [Kernel and foundation-library source](source-reimplementation/kernel-foundation/) | Published measurements; artifact release pending |
 | [Storage and service source](source-reimplementation/storage-services/) | Published measurements; artifact release pending |
+| [Devices and communication](system-reconstruction/device-communication/) | Reviewed measurements and input identities |
+| [System UI and applications](system-reconstruction/system-ui/) | Reviewed measurements and input identities |
 | [Independent E32 tooling](independent-tools/e32-tooling/) | Released checker and synthetic tests (linked) |
 
 See [publication policy](../docs/PUBLICATION.md), [license register](../LICENSES/LICENSE-GRANTS.md) and [provenance ledger](../docs/governance/PROVENANCE.md). No complete operating system or firmware is distributed here.
+
+## 2026-12-23 · Native apps and system services
+
+[Method and scope](../docs/devlog/2026-12-23-native-apps.md). Six TSV files contain 19 observations, including expected failures. Each row identifies its kernel image, raw disk and program bytes.
+
+- [Boot and kernel](system-reconstruction/boot-kernel/measurements-2026-12-23.tsv) · 1
+- [Kernel and foundation-library source](source-reimplementation/kernel-foundation/measurements-2026-12-23.tsv) · 2
+- [Graphics and window system](system-reconstruction/graphics-windowing/measurements-2026-12-23.tsv) · 2
+- [Devices and communication](system-reconstruction/device-communication/measurements-2026-12-23.tsv) · 8
+- [System UI and applications](system-reconstruction/system-ui/measurements-2026-12-23.tsv) · 5
+- [Storage and file systems](system-reconstruction/storage-filesystem/measurements-2026-12-23.tsv) · 1

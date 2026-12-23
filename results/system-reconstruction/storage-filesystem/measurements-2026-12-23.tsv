@@ -1,0 +1,2 @@
+scenario	scope	image_sha256	raw_disk_sha256	program_sha256	capture_seconds	qemu_rc	observation
+file-browser	read-only-preview	31cdd78165c6958f0f72677cda4083cfcccd6fdce79bb77ded6dfe7abd805528	62a611891bc71f255eae35cb677d21ed4fdcbbf3442bb9c4096fbda23f47c7cd	fbrow6.exe=02d61fdd145523c906113d1933aa0769f2c5f2009db0f95cb7c59578164ad368	32.95	0	17 touches, 18 states, 764 pixel samples. Text previews of 40 and 31 bytes, paging, an empty directory and rejection of binary preview.
