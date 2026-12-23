@@ -28,3 +28,11 @@ The image viewer used ECom, ICL, FBS and a window. Sampled colors came from the 
 [Machine-readable measurements and SHA-256 identities](measurements-2026-12-23.tsv) · [Method and limits](../../../docs/devlog/2026-12-23-native-apps.md) · [License register](../../../LICENSES/LICENSE-GRANTS.md)
 
 Only measurements are published for this review. Programs, patches, system images and raw captures remain outside the release.
+
+## 2026-12-24 · Input and drawing / 输入与绘制
+
+The same executable handled a mixed sequence, touch alone and a held key. The held-key result uses corrected pixel coordinates.
+
+同一程序覆盖混合输入、纯触摸和长按。长按结论来自按字模修正坐标后的原始记录重放。
+
+[Measurements / 实测表](integration-2026-12-24.tsv) · [Method / 方法](../../../docs/devlog/2026-12-24-integration.md)

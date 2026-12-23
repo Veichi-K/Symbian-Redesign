@@ -1,5 +1,11 @@
 # Changelog / 变更日志
 
+## 2026-12-24 — Character and process integration
+
+[Published nine observations](devlog/2026-12-24-integration.md) with separate original and replay verdicts for the held-key experiment. No additional code or firmware was distributed.
+
+增加四个模块的测量表，说明独立程序、重放修正与共享页边界。
+
 ## 2026-12-23 — Native guest measurements
 
 Published [19 observations across six modules](../results/) and the [review method](devlog/2026-12-23-native-apps.md). The release separates successful paths, expected refusals and unverified capabilities. No new software or images were released.

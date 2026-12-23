@@ -28,3 +28,12 @@ See [publication policy](../docs/PUBLICATION.md), [license register](../LICENSES
 - [Devices and communication](system-reconstruction/device-communication/measurements-2026-12-23.tsv) · 8
 - [System UI and applications](system-reconstruction/system-ui/measurements-2026-12-23.tsv) · 5
 - [Storage and file systems](system-reconstruction/storage-filesystem/measurements-2026-12-23.tsv) · 1
+
+## 2026-12-24 · Component integration
+
+Nine guest observations cover ten distinct E32 programs. One held-key recording was reassessed after a glyph-coordinate error. [Method and limits](../docs/devlog/2026-12-24-integration.md)
+
+- [Character conversion](source-reimplementation/storage-services/integration-2026-12-24.tsv)
+- [Input and drawing](system-reconstruction/graphics-windowing/integration-2026-12-24.tsv)
+- [Application lifecycle](system-reconstruction/system-ui/integration-2026-12-24.tsv)
+- [Process and shared memory](source-reimplementation/kernel-foundation/integration-2026-12-24.tsv)

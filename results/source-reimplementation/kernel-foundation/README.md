@@ -22,3 +22,11 @@ Both probes ran inside one process each. They do not establish scheduling fairne
 [Machine-readable measurements and SHA-256 identities](measurements-2026-12-23.tsv) · [Method and limits](../../../docs/devlog/2026-12-23-native-apps.md) · [License register](../../../LICENSES/LICENSE-GRANTS.md)
 
 Only measurements are published for this review. Programs, patches, system images and raw captures remain outside the release.
+
+## 2026-12-24 · Process and shared memory / 进程与共享内存
+
+Two independent probes observed process exits and a bounded exchange through shared memory. Timeouts and broad concurrency remain open.
+
+两组探针分别观察进程终态和有限共享内存交换。超时回收与广泛并发仍待验证。
+
+[Measurements / 实测表](integration-2026-12-24.tsv) · [Method / 方法](../../../docs/devlog/2026-12-24-integration.md)

@@ -21,3 +21,9 @@ These are goals, not claims of working features. Releases should state exact sco
 Validate typed input against actual character events, check local message queue cleanup under timeout and reconcile host read-only settings with guest volume attributes. [Recorded results](../results/).
 
 后续将分别核对字符事件、消息队列超时回收及只读卷属性。现有界面观测限定在固定虚拟机中。
+
+## 2026-12-24 · Read-only integration / 只读整合
+
+[Reviewed observations](devlog/2026-12-24-integration.md) cover character events, separate converters and local processes. Next, check the ABI and service dependencies on one input set, then join file reads, descriptors, child lifecycle and a small read-only application registry. Queue timeout recovery remains open. Compare host adapters only after the same fixtures can be reproduced across builds.
+
+先在同一输入基线上核 ABI 与服务依赖，再连通只读文件、描述符、子进程和固定登记入口。待同一组样本可复现后再比较现代宿主适配。

@@ -28,3 +28,12 @@
 - [设备驱动与通信](system-reconstruction/device-communication/measurements-2026-12-23.tsv) · 8
 - [系统界面与应用](system-reconstruction/system-ui/measurements-2026-12-23.tsv) · 5
 - [存储与文件系统](system-reconstruction/storage-filesystem/measurements-2026-12-23.tsv) · 1
+
+## 2026-12-24 · 组件整合
+
+9 组客体记录涉及 10 个不同的 E32 程序。长按场景按字模校正后复核，同一份记录只计一次。 [方法与限制](../docs/devlog/2026-12-24-integration.md)
+
+- [字符转换](source-reimplementation/storage-services/integration-2026-12-24.tsv)
+- [输入与绘制](system-reconstruction/graphics-windowing/integration-2026-12-24.tsv)
+- [应用生命周期](system-reconstruction/system-ui/integration-2026-12-24.tsv)
+- [进程与共享内存](source-reimplementation/kernel-foundation/integration-2026-12-24.tsv)

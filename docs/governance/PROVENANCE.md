@@ -46,3 +46,9 @@ The maintainer separately approved Apache-2.0 for four verified source files. Or
 ## 2026-12-23 · Native guest observations
 
 The [six module tables](../../results/README.md) and [review notes](../devlog/2026-12-23-native-apps.md) publish original measurements. The clients used the [fixed build and kernel](../upstream/UPSTREAMS.lock.tsv). Input capability work was based on [virtio_input.cpp](https://github.com/NeoSymbian/kernel/blob/6bbd51cbbd4b2b326beeb49065fb71ebefb9e809/baseport/arm64/virt_assp/virtio_input.cpp). Local service observations used a diagnostic variant of [NeoNet](https://github.com/NeoSymbian/neohw/blob/360e3efa3c939a47a8c6137e63fb60ce1a0aaf56/symbian/neonet/src/lib.rs). Both source files carry Apache-2.0 identifiers. Neither the source nor the changes are included here. The [existing grants](../../LICENSES/LICENSE-GRANTS.md) are unchanged.
+
+## 2026-12-24 · Bounded text and process probes
+
+The [integration review](../devlog/2026-12-24-integration.md) and four tables contain measurements and technical notes. The [fixed upstream set](../upstream/UPSTREAMS.lock.tsv) supplies the build and kernel baseline. One input image incorporates the previously described virtio input adaptation. The Rust build used the target configuration and cached core and compiler builtins associated with [neohw](https://github.com/NeoSymbian/neohw/tree/360e3efa3c939a47a8c6137e63fb60ce1a0aaf56). No new redistribution grant covers these programs, fonts, inputs or test tooling.
+
+本次仅发布测量事实和技术说明。相关程序、字形、输入和工具未增加分发授权。

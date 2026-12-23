@@ -1,0 +1,2 @@
+scenario	scope	image_sha256	raw_disk_sha256	program_sha256	capture_seconds	qemu_rc	observation
+fixed-child	launcher	31cdd78165c6958f0f72677cda4083cfcccd6fdce79bb77ded6dfe7abd805528	26d4ebddb4d6865b6f65081b036def9f54b610396ec23403aa7d3afefb662239	neolch37.exe=c4dd510ff59dced7d3cf1dc3b4cf8c09799b9341e9fec2a4d94053214077eba8|neoch36.exe=b0ff2001090d11ca593f31e79e9dae9012f087934fd5d3abd3d7c6329336f429	31.494	0	4 touches, 5 states and 253 color samples. Focus returned after voluntary child exit. Parent closed 2 of 2 tracked handles.

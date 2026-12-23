@@ -17,3 +17,11 @@ The launcher and the focus test used separate processes. The integrated navigati
 [Machine-readable measurements and SHA-256 identities](measurements-2026-12-23.tsv) · [Method and limits](../../../docs/devlog/2026-12-23-native-apps.md) · [License register](../../../LICENSES/LICENSE-GRANTS.md)
 
 Only measurements are published for this review. Programs, patches, system images and raw captures remain outside the release.
+
+## 2026-12-24 · Application lifecycle / 应用生命周期
+
+A launcher started one fixed child, recovered focus and returned to the shell. General application registration remains open.
+
+启动器拉起固定子程序，回收焦点后返回命令行。通用应用注册仍待验证。
+
+[Measurements / 实测表](integration-2026-12-24.tsv) · [Method / 方法](../../../docs/devlog/2026-12-24-integration.md)
