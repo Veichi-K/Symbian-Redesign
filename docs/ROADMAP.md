@@ -27,3 +27,9 @@ Validate typed input against actual character events, check local message queue 
 [Reviewed observations](devlog/2026-12-24-integration.md) cover character events, separate converters and local processes. Next, check the ABI and service dependencies on one input set, then join file reads, descriptors, child lifecycle and a small read-only application registry. Queue timeout recovery remains open. Compare host adapters only after the same fixtures can be reproduced across builds.
 
 先在同一输入基线上核 ABI 与服务依赖，再连通只读文件、描述符、子进程和固定登记入口。待同一组样本可复现后再比较现代宿主适配。
+
+## 2026-12-24 · Process boundaries / 进程边界
+
+[The file and image review](devlog/2026-12-24-file-service.md) identifies two priorities. Test framed replies within the kernel queue limit and bound the wait for a lost decoder callback. Then compare host input adapters using the same 24-byte records.
+
+先验证符合队列上限的分帧响应与解码回调缺失时的有界等待，再用相同的 24 字节记录比对宿主输入适配。

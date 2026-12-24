@@ -36,3 +36,11 @@ The same executable handled a mixed sequence, touch alone and a held key. The he
 同一程序覆盖混合输入、纯触摸和长按。长按结论来自按字模修正坐标后的原始记录重放。
 
 [Measurements / 实测表](integration-2026-12-24.tsv) · [Method / 方法](../../../docs/devlog/2026-12-24-integration.md)
+
+## 2026-12-24 · Image viewer / 图像查看器
+
+The viewer returned after a malformed bitmap and completed normal shutdown. A decoder that never calls back remains an open case.
+
+查看器从损坏位图返回并完成正常退出。解码器永不回调时的退出仍待验证。
+
+[Measurements / 实测表](service-2026-12-24.tsv) · [Method / 方法](../../../docs/devlog/2026-12-24-file-service.md)

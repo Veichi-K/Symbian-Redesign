@@ -1,5 +1,11 @@
 # Changelog / 变更日志
 
+## 2026-12-24 — Read-only file and application tests
+
+[Seven guest observations and one host layout study](devlog/2026-12-24-file-service.md) cover document recovery, normal image cleanup and local file requests. Cross-process file service remains unverified.
+
+新增七组客体记录和一项宿主布局研究。双进程文件服务仍待通过。
+
 ## 2026-12-24 — Character and process integration
 
 [Published nine observations](devlog/2026-12-24-integration.md) with separate original and replay verdicts for the held-key experiment. No additional code or firmware was distributed.

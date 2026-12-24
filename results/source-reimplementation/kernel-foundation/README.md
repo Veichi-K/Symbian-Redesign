@@ -30,3 +30,11 @@ Two independent probes observed process exits and a bounded exchange through sha
 两组探针分别观察进程终态和有限共享内存交换。超时回收与广泛并发仍待验证。
 
 [Measurements / 实测表](integration-2026-12-24.tsv) · [Method / 方法](../../../docs/devlog/2026-12-24-integration.md)
+
+## 2026-12-24 · Process notifications and FIFO / 进程通知与请求队列
+
+Cancelling a notification leaves the process lifetime to be checked separately. The queue test observes local ordering only.
+
+撤销通知后仍要独立确认进程终态。队列测试只验证本地顺序。
+
+[Measurements / 实测表](service-2026-12-24.tsv) · [Method / 方法](../../../docs/devlog/2026-12-24-file-service.md)

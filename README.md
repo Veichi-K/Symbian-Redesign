@@ -18,6 +18,7 @@ Our work combines independent research and upstream open-source development to m
 
 In QEMU, an ARM64 kernel runs ARM32 E32 clients. A touch-driven home view opens files, system information and images in one process. A separate test switched focus between two applications and verified voluntary exit. Configuration errors remain. A full desktop, network connectivity and modern hardware support are unverified.
 
+- [Read-only file round trips, document recovery and image viewing](docs/devlog/2026-12-24-file-service.md) · [Seven guest observations](results/README.md)
 - [Character conversion, input, process exits and shared memory](docs/devlog/2026-12-24-integration.md) · [Nine observations](results/README.md)
 - [Native app results and six measurement tables](results/README.md) · [Review method](docs/devlog/2026-12-23-native-apps.md)
 - [Guest measurements and input hashes](docs/devlog/2026-12-22-guest-results.md)

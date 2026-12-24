@@ -25,3 +25,11 @@ A launcher started one fixed child, recovered focus and returned to the shell. G
 启动器拉起固定子程序，回收焦点后返回命令行。通用应用注册仍待验证。
 
 [Measurements / 实测表](integration-2026-12-24.tsv) · [Method / 方法](../../../docs/devlog/2026-12-24-integration.md)
+
+## 2026-12-24 · Registration and documents / 应用注册与文档
+
+A fixed registry launched a child twice. In a separate test, the launcher reopened a valid document after a malformed file. The document check uses the corrected parser.
+
+固定注册表两次启动子程序。另一组记录显示损坏文档返回后仍能打开有效文件。文档结论采用修正后的解析器。
+
+[Measurements / 实测表](service-2026-12-24.tsv) · [Method / 方法](../../../docs/devlog/2026-12-24-file-service.md)

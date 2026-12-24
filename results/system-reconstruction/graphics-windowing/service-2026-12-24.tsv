@@ -1,0 +1,2 @@
+scenario	scope	image_sha256	raw_disk_sha256	program_sha256	capture_seconds	qemu_rc	observation
+image-viewer	normal-exit	31cdd78165c6958f0f72677cda4083cfcccd6fdce79bb77ded6dfe7abd805528	73eeed263baa7f5e08598b0c045e188a4780e6c3e4a75092da8bffd5bb98fd6b	neolch47.exe=f829f588cb699fc9c288a8a2749fd8744d0949f796a61de664b1c86df33278e3	35.512	0	31 touches, 32 states and 1,784 color samples. Three successful decodes and one expected error. Nine named shutdown steps in order.

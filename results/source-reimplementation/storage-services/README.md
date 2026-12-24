@@ -17,3 +17,11 @@ Three separate E32 executables use bounded Rust functions from C++ through a C A
 三个独立 E32 程序用 C++ 经 C ABI 调用有界 Rust 函数。接入真实文件仍待验证。
 
 [Measurements / 实测表](integration-2026-12-24.tsv) · [Method / 方法](../../../docs/devlog/2026-12-24-integration.md)
+
+## 2026-12-24 · Read-only files / 只读文件
+
+A C++ client passed a bounded file buffer through a unified Rust conversion unit. The file service ran within one process. The separate two-process trial failed during queue setup.
+
+C++ 客户端将有限长度的文件缓冲区交给统一 Rust 转换单元。文件服务通过范围限于单进程。另一次双进程尝试在创建队列时失败。
+
+[Measurements / 实测表](service-2026-12-24.tsv) · [Method / 方法](../../../docs/devlog/2026-12-24-file-service.md)

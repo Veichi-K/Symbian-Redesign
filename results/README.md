@@ -37,3 +37,13 @@ Nine guest observations cover ten distinct E32 programs. One held-key recording 
 - [Input and drawing](system-reconstruction/graphics-windowing/integration-2026-12-24.tsv)
 - [Application lifecycle](system-reconstruction/system-ui/integration-2026-12-24.tsv)
 - [Process and shared memory](source-reimplementation/kernel-foundation/integration-2026-12-24.tsv)
+
+## 2026-12-24 · File reads and application recovery
+
+Seven read-only guest observations cover eleven distinct E32 programs. The input layout check is host-only. [Method and limits](../docs/devlog/2026-12-24-file-service.md)
+
+- [Process notifications and FIFO](source-reimplementation/kernel-foundation/service-2026-12-24.tsv)
+- [Registration and documents](system-reconstruction/system-ui/service-2026-12-24.tsv)
+- [Read-only files](source-reimplementation/storage-services/service-2026-12-24.tsv)
+- [Image viewer](system-reconstruction/graphics-windowing/service-2026-12-24.tsv)
+- [Host input layout](system-reconstruction/device-communication/README.md)

@@ -20,3 +20,9 @@ The startup comparison used the same disk with two different images. An access d
 [Machine-readable measurements and SHA-256 identities](measurements-2026-12-23.tsv) · [Method and limits](../../../docs/devlog/2026-12-23-native-apps.md) · [License register](../../../LICENSES/LICENSE-GRANTS.md)
 
 Only measurements are published for this review. Programs, patches, system images and raw captures remain outside the release.
+
+## 2026-12-24 · Host input layout / 宿主输入布局
+
+The native ARM64 Mac fixture passed 37 checks. Five cross-compiled objects agreed on a 24-byte event record without a local pointer. The [layout table](../../../docs/devlog/2026-12-24-file-service.md#host-layout) lists the data models. None of those five targets ran the fixture.
+
+Mac ARM64 原生测试通过 37 项。五个交叉编译对象的事件记录均为 24 字节，不携带宿主指针。只读出了目标布局，尚未在这些目标上执行。

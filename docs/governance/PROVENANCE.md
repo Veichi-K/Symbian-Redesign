@@ -52,3 +52,9 @@ The [six module tables](../../results/README.md) and [review notes](../devlog/20
 The [integration review](../devlog/2026-12-24-integration.md) and four tables contain measurements and technical notes. The [fixed upstream set](../upstream/UPSTREAMS.lock.tsv) supplies the build and kernel baseline. One input image incorporates the previously described virtio input adaptation. The Rust build used the target configuration and cached core and compiler builtins associated with [neohw](https://github.com/NeoSymbian/neohw/tree/360e3efa3c939a47a8c6137e63fb60ce1a0aaf56). No new redistribution grant covers these programs, fonts, inputs or test tooling.
 
 本次仅发布测量事实和技术说明。相关程序、字形、输入和工具未增加分发授权。
+
+## 2026-12-24 · File reads, launchers and host layout
+
+The [review](../devlog/2026-12-24-file-service.md) reports project measurements on the [pinned build and kernel](../upstream/UPSTREAMS.lock.tsv), including the input variant described above. The queue bound comes from the fixed [message queue interface](https://github.com/NeoSymbian/kernel/blob/6bbd51cbbd4b2b326beeb49065fb71ebefb9e809/kernel/eka/include/e32msgqueue.h). The separate input fixture measures a proposed event format. The [license grants](../../LICENSES/LICENSE-GRANTS.md) are unchanged.
+
+本次仅发布项目测量事实与研究说明。运行环境依赖 NeoSymbian，宿主事件格式为独立夹具。未发布程序、上游材料、日志、位图、字形、磁盘或固件，未扩展许可范围。
