@@ -65,3 +65,9 @@ Historical dates in development records identify the underlying research, not th
 [Guest observations](devlog/2026-12-24-directory-selection.md) cover file selection, pending navigation, application recovery and service checks. Added four tables of measurements.
 
 新增四份测量表，记录真实目录选择、待决导航、应用恢复与服务校验。
+
+## 2026-12-25 · Document sessions / 文档会话
+
+[File selection and worker sessions](devlog/2026-12-25-document-sessions.md) adds three tables covering 12 accepted runs. The home view and the two-generation service were tested separately.
+
+新增三份测量表，覆盖 12 组通过复核的运行。主页选择与两代服务分别验证。

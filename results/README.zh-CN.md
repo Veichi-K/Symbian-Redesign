@@ -65,3 +65,11 @@
 - [主页与文档恢复](system-reconstruction/system-ui/directory-2026-12-24.tsv)
 - [输入映射](system-reconstruction/device-communication/directory-2026-12-24.tsv)
 - [服务校验](source-reimplementation/storage-services/directory-2026-12-24.tsv)
+
+## 2026-12-25 · 文件选择与工作进程会话
+
+三份测量表覆盖 12 组通过复核的客体运行和 26 个不同的程序。 [方法与限制](../docs/devlog/2026-12-25-document-sessions.md)
+
+- [文档与图片导航](system-reconstruction/system-ui/sessions-2026-12-25.tsv)
+- [文档服务与请求身份](source-reimplementation/storage-services/sessions-2026-12-25.tsv)
+- [队列恢复实验](system-reconstruction/storage-filesystem/sessions-2026-12-25.tsv)

@@ -49,3 +49,11 @@ The home view launched the directory viewer, opened a valid, a malformed and a v
 主页先启动目录查看器，再依次打开有效、损坏、有效文档，最后启动信息应用。
 
 [Measurements / 实测表](directory-2026-12-24.tsv) · [Method / 方法](../../../docs/devlog/2026-12-24-directory-selection.md)
+
+## 2026-12-25 · Document and image navigation / 文档与图片导航
+
+The document viewer opened a two-page file list and returned to the home view. Two separate image tests exercised Back and Exit with a delayed test worker.
+
+文档查看器打开两页文件列表并返回主页。另两次图片测试通过延迟替身分别验证待决期间的返回和退出。
+
+[Measurements / 实测表](sessions-2026-12-25.tsv) · [Method / 方法](../../../docs/devlog/2026-12-25-document-sessions.md)

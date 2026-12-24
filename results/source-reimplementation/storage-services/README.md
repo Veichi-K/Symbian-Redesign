@@ -41,3 +41,11 @@ Rust frame checks ran in a document client and short-name checks ran in an image
 文档客户端使用 Rust 校验帧，图片进程使用 Rust 校验短名。旧请求语法另行测量。
 
 [Measurements / 实测表](directory-2026-12-24.tsv) · [Method / 方法](../../../docs/devlog/2026-12-24-directory-selection.md)
+
+## 2026-12-25 · Document service and request identity / 文档服务与请求身份
+
+A standalone client reused sequence numbers across two worker generations. The reply carried the generation and both halves of each 32-bit sequence.
+
+独立客户端在两代工作进程中复用序号。应答携带代次和 32 位序号的高低两部分。
+
+[Measurements / 实测表](sessions-2026-12-25.tsv) · [Method / 方法](../../../docs/devlog/2026-12-25-document-sessions.md)

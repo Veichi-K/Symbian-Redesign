@@ -16,8 +16,9 @@ Our work combines independent research and upstream open-source development to m
 
 > **Experimental research project.** Not yet a complete operating system or a downloadable phone firmware.
 
-In QEMU, an ARM64 kernel runs ARM32 E32 clients. In one session the home view opened a three-page image browser, recovered from a malformed document and launched an information app. The browser uses a controlled read-only directory. Configuration errors remain. A full desktop, networking and modern hardware support are unverified.
+In QEMU, an ARM64 kernel runs ARM32 E32 applications. From the home view, a document viewer listed six test files on two pages, handled a malformed file and returned home. A separate service test completed two worker generations. Combining these paths in one session is the next milestone. Configuration errors remain. A full desktop, networking and modern hardware support are unverified.
 
+- [File selection and worker sessions](docs/devlog/2026-12-25-document-sessions.md) · [Measurements](results/README.md)
 - [Directory selection and service checks](docs/devlog/2026-12-24-directory-selection.md) · [Four measurement tables](results/README.md)
 - [Independent workers and input](docs/devlog/2026-12-24-independent-workers.md) · [Four measurement tables](results/README.md)
 - [Read-only file round trips, document recovery and image viewing](docs/devlog/2026-12-24-file-service.md) · [Seven guest observations](results/README.md)

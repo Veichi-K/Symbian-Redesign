@@ -70,3 +70,9 @@ The [worker review](../devlog/2026-12-24-independent-workers.md) describes proje
 [Directory selection](../devlog/2026-12-24-directory-selection.md) records project-owned observations over the [existing platform](../upstream/UPSTREAMS.lock.tsv). The release adds measured facts and explanatory text. No new grants, binaries, sources, raw logs, images or firmware are included.
 
 本次记录项目实验测量与说明。系统、接口及工具链沿用上游归属，不新增授权或分发源码、二进制、原始日志、镜像与固件。
+
+## 2026-12-25 · File selection and worker sessions
+
+[Reviewed observations](../devlog/2026-12-25-document-sessions.md) and [three tables](../../results/README.md) record the project's measurements on the [existing upstream platform](../upstream/UPSTREAMS.lock.tsv). The identifiers describe the tested inputs. The [existing grants](../../LICENSES/LICENSE-GRANTS.md) are unchanged. This update distributes no guest source, firmware, binaries, images, fonts or raw traces.
+
+本次发布项目实测事实与研究说明。上游平台及工具归属保持不变。哈希用于标识测试输入，许可范围不变，未发布客体源码、固件、二进制、镜像、字形或原始日志。

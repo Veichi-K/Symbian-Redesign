@@ -27,3 +27,11 @@ The browser exercised a fixed fixture directory. No write or persistence test wa
 [Machine-readable measurements and SHA-256 identities](measurements-2026-12-23.tsv) · [Method and limits](../../../docs/devlog/2026-12-23-native-apps.md) · [License register](../../../LICENSES/LICENSE-GRANTS.md)
 
 Only measurements are published for this review. Programs, patches, system images and raw captures remain outside the release.
+
+## 2026-12-25 · Queue recovery fixture / 队列恢复实验
+
+Two native processes exchanged messages in eight sessions. The fixture isolates queue behavior and performs no file I/O.
+
+两个原生进程在八次会话中交换消息。该夹具单独验证队列行为，没有读写文件。
+
+[Measurements / 实测表](sessions-2026-12-25.tsv) · [Method / 方法](../../../docs/devlog/2026-12-25-document-sessions.md)

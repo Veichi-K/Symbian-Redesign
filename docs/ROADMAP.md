@@ -45,3 +45,9 @@ Validate typed input against actual character events, check local message queue 
 The [read-only selection experiment](devlog/2026-12-24-directory-selection.md) reached the home view. Next, verify the image worker in that same session, reconcile file-close counters, test request identity across sequence rollover and check real window coordinates.
 
 只读目录选择已接入主页。下一步在同一会话核验新图片服务，核对文件关闭计数，测试跨序号边界的请求身份和真实窗口坐标。
+
+## 2026-12-25 · Reopen files from home / 从主页重新打开文件
+
+Connect the [document viewer and two-generation service](devlog/2026-12-25-document-sessions.md) in one session. Check page selection, focus, rejection of late replies, resource recovery and switching between documents and images.
+
+在同一会话中接通文档列表和两代服务，核对页码与焦点、迟到应答拒绝、资源回收和图文切换。

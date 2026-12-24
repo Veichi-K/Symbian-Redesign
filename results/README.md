@@ -65,3 +65,11 @@ Four tables cover 14 guest runs and 19 distinct programs, including four earlier
 - [Home and document recovery](system-reconstruction/system-ui/directory-2026-12-24.tsv)
 - [Mapped input](system-reconstruction/device-communication/directory-2026-12-24.tsv)
 - [Service validation](source-reimplementation/storage-services/directory-2026-12-24.tsv)
+
+## 2026-12-25 · File selection and worker sessions
+
+Three tables cover 12 reviewed guest runs and 26 distinct programs. [Method and limits](../docs/devlog/2026-12-25-document-sessions.md)
+
+- [Document and image navigation](system-reconstruction/system-ui/sessions-2026-12-25.tsv)
+- [Document service and request identity](source-reimplementation/storage-services/sessions-2026-12-25.tsv)
+- [Queue recovery fixture](system-reconstruction/storage-filesystem/sessions-2026-12-25.tsv)

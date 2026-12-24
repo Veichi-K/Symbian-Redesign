@@ -1,0 +1,2 @@
+scenario	scope	image_sha256	raw_disk_sha256	program_sha256	capture_seconds	qemu_rc	observation
+queue-recovery	controlled process pairs	31cdd78165c6958f0f72677cda4083cfcccd6fdce79bb77ded6dfe7abd805528	08b06f25cefbce9a006f34492ecbb1b803df24a654b11fd642152ca290540e28	d289p.exe=1137cccd288d1405abfbb586eed9d36ec999a1dbf1b9db36dd66ecc62ec7700a|d289w.exe=6d68392947a9687399f4a574a2f0ef81866997a520472f4e8877eed622dc4e4a	32.982	0	4 injected faults each followed by a fresh successful session. This fixture performs no file I/O.
