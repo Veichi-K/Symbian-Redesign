@@ -33,3 +33,11 @@ Separate experiments verified a full-width process identity for bounded reads an
 两个实验分别验证了有界读取的全宽进程身份和独立 Rust 转换服务。异常时序仍待验证。
 
 [Measurements / 实测表](workers-2026-12-24.tsv) · [Method / 方法](../../../docs/devlog/2026-12-24-independent-workers.md)
+
+## 2026-12-24 · Service validation / 服务校验
+
+Rust frame checks ran in a document client and short-name checks ran in an image worker. The legacy request grammar was measured separately.
+
+文档客户端使用 Rust 校验帧，图片进程使用 Rust 校验短名。旧请求语法另行测量。
+
+[Measurements / 实测表](directory-2026-12-24.tsv) · [Method / 方法](../../../docs/devlog/2026-12-24-directory-selection.md)

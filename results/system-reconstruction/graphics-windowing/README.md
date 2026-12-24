@@ -52,3 +52,11 @@ Back and Exit took different paths while decoding. The dynamic viewer uses selec
 解码待决时，返回和退出分别处理。动态查看器按枚举选择，短文件名服务单独测试。
 
 [Measurements / 实测表](workers-2026-12-24.tsv) · [Method / 方法](../../../docs/devlog/2026-12-24-independent-workers.md)
+
+## 2026-12-24 · Paged image selection / 图片分页选择
+
+The viewer read a controlled directory. Back restored the list while decoding was pending. Exit waited for worker completion.
+
+查看器枚举受控目录。在解码待决时返回可恢复列表，退出则等待工作进程完成。
+
+[Measurements / 实测表](directory-2026-12-24.tsv) · [Method / 方法](../../../docs/devlog/2026-12-24-directory-selection.md)

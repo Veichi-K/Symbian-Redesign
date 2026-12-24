@@ -56,3 +56,12 @@
 - [读取与转换服务](source-reimplementation/storage-services/workers-2026-12-24.tsv)
 - [解码与导航](system-reconstruction/graphics-windowing/workers-2026-12-24.tsv)
 - [应用启动](system-reconstruction/system-ui/workers-2026-12-24.tsv)
+
+## 2026-12-24 · 目录选择与服务校验
+
+四份表涵盖 14 组客体运行及 19 个不同的程序，其中 4 个为既有依赖。 [方法与限制](../docs/devlog/2026-12-24-directory-selection.md)
+
+- [图片分页选择](system-reconstruction/graphics-windowing/directory-2026-12-24.tsv)
+- [主页与文档恢复](system-reconstruction/system-ui/directory-2026-12-24.tsv)
+- [输入映射](system-reconstruction/device-communication/directory-2026-12-24.tsv)
+- [服务校验](source-reimplementation/storage-services/directory-2026-12-24.tsv)

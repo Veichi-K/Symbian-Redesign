@@ -64,3 +64,9 @@ The [review](../devlog/2026-12-24-file-service.md) reports project measurements 
 The [worker review](../devlog/2026-12-24-independent-workers.md) describes project experiments on the [pinned NeoSymbian environment](../upstream/UPSTREAMS.lock.tsv) and the previously documented input adaptation. The new tables contain observations and hashes. The [existing grants](../../LICENSES/LICENSE-GRANTS.md) are unchanged.
 
 新增内容限项目自有测量与说明。上游平台、原生接口及工具链保留原有归属。未新增源码、字形、图片样本、原始串口、磁盘或固件分发。
+
+## 2026-12-24 · Directory and service observations
+
+[Directory selection](../devlog/2026-12-24-directory-selection.md) records project-owned observations over the [existing platform](../upstream/UPSTREAMS.lock.tsv). The release adds measured facts and explanatory text. No new grants, binaries, sources, raw logs, images or firmware are included.
+
+本次记录项目实验测量与说明。系统、接口及工具链沿用上游归属，不新增授权或分发源码、二进制、原始日志、镜像与固件。

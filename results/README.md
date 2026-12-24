@@ -56,3 +56,12 @@ Four tables record 14 verified runs, including earlier baselines. They cover 22 
 - [Read and conversion services](source-reimplementation/storage-services/workers-2026-12-24.tsv)
 - [Decode and navigation](system-reconstruction/graphics-windowing/workers-2026-12-24.tsv)
 - [Application launches](system-reconstruction/system-ui/workers-2026-12-24.tsv)
+
+## 2026-12-24 · Directory selection and service checks
+
+Four tables cover 14 guest runs and 19 distinct programs, including four earlier dependencies. [Method and limits](../docs/devlog/2026-12-24-directory-selection.md)
+
+- [Paged image selection](system-reconstruction/graphics-windowing/directory-2026-12-24.tsv)
+- [Home and document recovery](system-reconstruction/system-ui/directory-2026-12-24.tsv)
+- [Mapped input](system-reconstruction/device-communication/directory-2026-12-24.tsv)
+- [Service validation](source-reimplementation/storage-services/directory-2026-12-24.tsv)

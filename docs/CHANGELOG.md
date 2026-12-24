@@ -59,3 +59,9 @@ Historical dates in development records identify the underlying research, not th
 
 - 在首批八次复跑后，补记签名、数值、压缩 Unicode 和缺失相对 ID 的真实读回。
 - Added a [separate guest run](devlog/2026-12-22-guest-results.md) for resource signatures, numeric fields, compressed Unicode and a missing relative ID.
+
+## 2026-12-24 · Directory selection / 目录选择
+
+[Guest observations](devlog/2026-12-24-directory-selection.md) cover file selection, pending navigation, application recovery and service checks. Added four tables of measurements.
+
+新增四份测量表，记录真实目录选择、待决导航、应用恢复与服务校验。

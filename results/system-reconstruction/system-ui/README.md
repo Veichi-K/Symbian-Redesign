@@ -41,3 +41,11 @@ Five launches completed in one session. The valid document client ran twice.
 同一会话完成五次启动，其中有效文档客户端运行两次。
 
 [Measurements / 实测表](workers-2026-12-24.tsv) · [Method / 方法](../../../docs/devlog/2026-12-24-independent-workers.md)
+
+## 2026-12-24 · Home and document recovery / 主页与文档恢复
+
+The home view launched the directory viewer, opened a valid, a malformed and a valid document in sequence, then launched the information app.
+
+主页先启动目录查看器，再依次打开有效、损坏、有效文档，最后启动信息应用。
+
+[Measurements / 实测表](directory-2026-12-24.tsv) · [Method / 方法](../../../docs/devlog/2026-12-24-directory-selection.md)

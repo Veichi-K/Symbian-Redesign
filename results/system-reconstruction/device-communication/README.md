@@ -34,3 +34,11 @@ Generated gestures and a held key crossed the Mac bridge into a QEMU guest. Focu
 Mac 生成的触摸和长按进入 QEMU 客体。焦点只表示适配器内部状态。
 
 [Measurements / 实测表](workers-2026-12-24.tsv) · [Method / 方法](../../../docs/devlog/2026-12-24-independent-workers.md)
+
+## 2026-12-24 · Mapped input / 输入映射
+
+Synthetic window coordinates produced real guest input. Corrected mapping in a live AppKit window still requires a separate test.
+
+合成窗口坐标驱动了客体实际输入。修正后的 AppKit 窗口仍需单独实测。
+
+[Measurements / 实测表](directory-2026-12-24.tsv) · [Method / 方法](../../../docs/devlog/2026-12-24-directory-selection.md)
