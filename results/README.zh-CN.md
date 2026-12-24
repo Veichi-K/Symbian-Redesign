@@ -47,3 +47,12 @@
 - [只读文件](source-reimplementation/storage-services/service-2026-12-24.tsv)
 - [图像查看器](system-reconstruction/graphics-windowing/service-2026-12-24.tsv)
 - [宿主输入布局](system-reconstruction/device-communication/README.md)
+
+## 2026-12-24 · 独立服务与输入交互
+
+四份表记录 14 组通过的运行证据，含前置对照，共涉及 22 个不同的 E32 程序。 [方法与限制](../docs/devlog/2026-12-24-independent-workers.md)
+
+- [宿主输入](system-reconstruction/device-communication/workers-2026-12-24.tsv)
+- [读取与转换服务](source-reimplementation/storage-services/workers-2026-12-24.tsv)
+- [解码与导航](system-reconstruction/graphics-windowing/workers-2026-12-24.tsv)
+- [应用启动](system-reconstruction/system-ui/workers-2026-12-24.tsv)

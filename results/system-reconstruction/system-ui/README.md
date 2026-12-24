@@ -33,3 +33,11 @@ A fixed registry launched a child twice. In a separate test, the launcher reopen
 固定注册表两次启动子程序。另一组记录显示损坏文档返回后仍能打开有效文件。文档结论采用修正后的解析器。
 
 [Measurements / 实测表](service-2026-12-24.tsv) · [Method / 方法](../../../docs/devlog/2026-12-24-file-service.md)
+
+## 2026-12-24 · Application launches / 应用启动
+
+Five launches completed in one session. The valid document client ran twice.
+
+同一会话完成五次启动，其中有效文档客户端运行两次。
+
+[Measurements / 实测表](workers-2026-12-24.tsv) · [Method / 方法](../../../docs/devlog/2026-12-24-independent-workers.md)

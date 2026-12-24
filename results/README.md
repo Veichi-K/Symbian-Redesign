@@ -47,3 +47,12 @@ Seven read-only guest observations cover eleven distinct E32 programs. The input
 - [Read-only files](source-reimplementation/storage-services/service-2026-12-24.tsv)
 - [Image viewer](system-reconstruction/graphics-windowing/service-2026-12-24.tsv)
 - [Host input layout](system-reconstruction/device-communication/README.md)
+
+## 2026-12-24 · Independent workers and input
+
+Four tables record 14 verified runs, including earlier baselines. They cover 22 distinct E32 programs. [Method and limits](../docs/devlog/2026-12-24-independent-workers.md)
+
+- [Host input](system-reconstruction/device-communication/workers-2026-12-24.tsv)
+- [Read and conversion services](source-reimplementation/storage-services/workers-2026-12-24.tsv)
+- [Decode and navigation](system-reconstruction/graphics-windowing/workers-2026-12-24.tsv)
+- [Application launches](system-reconstruction/system-ui/workers-2026-12-24.tsv)

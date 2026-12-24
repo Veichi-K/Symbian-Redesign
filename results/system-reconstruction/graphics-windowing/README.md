@@ -44,3 +44,11 @@ The viewer returned after a malformed bitmap and completed normal shutdown. A de
 查看器从损坏位图返回并完成正常退出。解码器永不回调时的退出仍待验证。
 
 [Measurements / 实测表](service-2026-12-24.tsv) · [Method / 方法](../../../docs/devlog/2026-12-24-file-service.md)
+
+## 2026-12-24 · Decode and navigation / 解码与导航
+
+Back and Exit took different paths while decoding. The dynamic viewer uses selectors. Short file names were tested separately.
+
+解码待决时，返回和退出分别处理。动态查看器按枚举选择，短文件名服务单独测试。
+
+[Measurements / 实测表](workers-2026-12-24.tsv) · [Method / 方法](../../../docs/devlog/2026-12-24-independent-workers.md)

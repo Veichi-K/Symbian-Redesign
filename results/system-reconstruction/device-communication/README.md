@@ -26,3 +26,11 @@ Only measurements are published for this review. Programs, patches, system image
 The native ARM64 Mac fixture passed 37 checks. Five cross-compiled objects agreed on a 24-byte event record without a local pointer. The [layout table](../../../docs/devlog/2026-12-24-file-service.md#host-layout) lists the data models. None of those five targets ran the fixture.
 
 Mac ARM64 原生测试通过 37 项。五个交叉编译对象的事件记录均为 24 字节，不携带宿主指针。只读出了目标布局，尚未在这些目标上执行。
+
+## 2026-12-24 · Host input / 宿主输入
+
+Generated gestures and a held key crossed the Mac bridge into a QEMU guest. Focus is local adapter state.
+
+Mac 生成的触摸和长按进入 QEMU 客体。焦点只表示适配器内部状态。
+
+[Measurements / 实测表](workers-2026-12-24.tsv) · [Method / 方法](../../../docs/devlog/2026-12-24-independent-workers.md)

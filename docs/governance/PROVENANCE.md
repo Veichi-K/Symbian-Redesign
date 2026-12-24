@@ -58,3 +58,9 @@ The [integration review](../devlog/2026-12-24-integration.md) and four tables co
 The [review](../devlog/2026-12-24-file-service.md) reports project measurements on the [pinned build and kernel](../upstream/UPSTREAMS.lock.tsv), including the input variant described above. The queue bound comes from the fixed [message queue interface](https://github.com/NeoSymbian/kernel/blob/6bbd51cbbd4b2b326beeb49065fb71ebefb9e809/kernel/eka/include/e32msgqueue.h). The separate input fixture measures a proposed event format. The [license grants](../../LICENSES/LICENSE-GRANTS.md) are unchanged.
 
 本次仅发布项目测量事实与研究说明。运行环境依赖 NeoSymbian，宿主事件格式为独立夹具。未发布程序、上游材料、日志、位图、字形、磁盘或固件，未扩展许可范围。
+
+## 2026-12-24 · Independent worker measurements
+
+The [worker review](../devlog/2026-12-24-independent-workers.md) describes project experiments on the [pinned NeoSymbian environment](../upstream/UPSTREAMS.lock.tsv) and the previously documented input adaptation. The new tables contain observations and hashes. The [existing grants](../../LICENSES/LICENSE-GRANTS.md) are unchanged.
+
+新增内容限项目自有测量与说明。上游平台、原生接口及工具链保留原有归属。未新增源码、字形、图片样本、原始串口、磁盘或固件分发。

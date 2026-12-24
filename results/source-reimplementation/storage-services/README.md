@@ -25,3 +25,11 @@ A C++ client passed a bounded file buffer through a unified Rust conversion unit
 C++ 客户端将有限长度的文件缓冲区交给统一 Rust 转换单元。文件服务通过范围限于单进程。另一次双进程尝试在创建队列时失败。
 
 [Measurements / 实测表](service-2026-12-24.tsv) · [Method / 方法](../../../docs/devlog/2026-12-24-file-service.md)
+
+## 2026-12-24 · Read and conversion services / 读取与转换服务
+
+Separate experiments verified a full-width process identity for bounded reads and a Rust conversion worker. Error timing remains open.
+
+两个实验分别验证了有界读取的全宽进程身份和独立 Rust 转换服务。异常时序仍待验证。
+
+[Measurements / 实测表](workers-2026-12-24.tsv) · [Method / 方法](../../../docs/devlog/2026-12-24-independent-workers.md)

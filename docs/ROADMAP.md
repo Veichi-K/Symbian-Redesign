@@ -33,3 +33,9 @@ Validate typed input against actual character events, check local message queue 
 [The file and image review](devlog/2026-12-24-file-service.md) identifies two priorities. Test framed replies within the kernel queue limit and bound the wait for a lost decoder callback. Then compare host input adapters using the same 24-byte records.
 
 先验证符合队列上限的分帧响应与解码回调缺失时的有界等待，再用相同的 24 字节记录比对宿主输入适配。
+
+## 2026-12-24 · File selection and service recovery / 文件选择与服务恢复
+
+[Independent worker results](devlog/2026-12-24-independent-workers.md) support a next step of connecting read-only directory selection to bounded name-based decoding. Check notification errors and deadline ties before relying on the service under failure. Compare generated event streams with a local window adapter.
+
+下一步将受控目录中的只读选择接入短名解码，验证通知失败与计时器同时完成的处理，并用相同事件序列对照本地窗口适配。

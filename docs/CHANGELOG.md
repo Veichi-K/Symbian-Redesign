@@ -1,5 +1,11 @@
 # Changelog / 变更日志
 
+## 2026-12-24 — Independent workers and input
+
+[Four measurement tables](devlog/2026-12-24-independent-workers.md) cover input, file reads, conversion, image decoding and application launches. Three incomplete runs remain excluded.
+
+新增跨进程文件及图像服务、输入桥和统一主页的测量结果。三组未通过记录单列原因。
+
 ## 2026-12-24 — Read-only file and application tests
 
 [Seven guest observations and one host layout study](devlog/2026-12-24-file-service.md) cover document recovery, normal image cleanup and local file requests. Cross-process file service remains unverified.
