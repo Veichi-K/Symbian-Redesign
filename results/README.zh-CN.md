@@ -81,3 +81,12 @@
 - [从文件列表打开文档](system-reconstruction/system-ui/handoff-2026-12-25.tsv)
 - [目录条目与预览](system-reconstruction/storage-filesystem/handoff-2026-12-25.tsv)
 - [工作进程与配置服务](source-reimplementation/storage-services/handoff-2026-12-25.tsv)
+
+## 2026-12-25 · 图文交接与跨启动配置
+
+四份测量表覆盖 10 组经复核的客体观测和 10 个不同的程序。 [方法与限制](../docs/devlog/2026-12-25-image-handoff-and-restart.md)
+
+- [工作进程退出与跨启动配置](source-reimplementation/storage-services/restart-2026-12-25.tsv)
+- [只读块设备与触摸输入](system-reconstruction/boot-kernel/restart-2026-12-25.tsv)
+- [查看器返回后的文件选择](system-reconstruction/system-ui/restart-2026-12-25.tsv)
+- [窄幅图像解码](system-reconstruction/graphics-windowing/restart-2026-12-25.tsv)

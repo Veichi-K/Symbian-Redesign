@@ -27,3 +27,11 @@ HAL reported a 15625 μs system tick, 1000 μs nano tick and 62.5 MHz fast count
 [Machine-readable measurements and SHA-256 identities](measurements-2026-12-23.tsv) · [Method and limits](../../../docs/devlog/2026-12-23-native-apps.md) · [License register](../../../LICENSES/LICENSE-GRANTS.md)
 
 Only measurements are published for this review. Programs, patches, system images and raw captures remain outside the release.
+
+## 2026-12-25 · Read-only block I/O and touch input / 只读块设备与触摸输入
+
+With the same disk and touch sequence, the combined kernel brought failed writes from 61 to zero for this workload.
+
+相同磁盘与触摸序列下，组合内核将本次负载的失败写入次数从 61 降至零。
+
+[Measurements / 实测表](restart-2026-12-25.tsv) · [Method / 方法](../../../docs/devlog/2026-12-25-image-handoff-and-restart.md)

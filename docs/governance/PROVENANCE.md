@@ -82,3 +82,9 @@ The [worker review](../devlog/2026-12-24-independent-workers.md) describes proje
 [Reviewed observations](../devlog/2026-12-25-file-handoff.md) and [three tables](../../results/README.md) record the project's measurements on the [existing upstream platform](../upstream/UPSTREAMS.lock.tsv). The identifiers describe the tested inputs. The [existing grants](../../LICENSES/LICENSE-GRANTS.md) are unchanged. This update distributes no guest source, firmware, binaries, images, fonts or raw traces.
 
 本次发布项目实测事实与研究说明。上游平台及工具归属保持不变。哈希用于标识测试输入，许可范围不变，未发布客体源码、固件、二进制、镜像、字形或原始日志。
+
+## 2026-12-25 · Image handoff and restart
+
+[Project observations](../devlog/2026-12-25-image-handoff-and-restart.md) and [four tables](../../results/README.md) describe measurements on the [existing NeoSymbian platform](../upstream/UPSTREAMS.lock.tsv), including a comparison of two derivative kernels. The [existing grants](../../LICENSES/LICENSE-GRANTS.md) are unchanged.
+
+本次仅发布项目实测事实与研究说明，包括两个 NeoSymbian 衍生内核的对照。测试输入以摘要标识。授权范围不变，未发布客体源码、二进制、固件、镜像或原始日志。

@@ -81,3 +81,12 @@ Three tables cover 8 reviewed guest runs and 17 distinct programs. [Method and l
 - [Open a document from the file list](system-reconstruction/system-ui/handoff-2026-12-25.tsv)
 - [Directory entries and previews](system-reconstruction/storage-filesystem/handoff-2026-12-25.tsv)
 - [Worker lifecycle and settings](source-reimplementation/storage-services/handoff-2026-12-25.tsv)
+
+## 2026-12-25 · Image handoff and settings across boots
+
+Four tables cover 10 reviewed guest observations and 10 distinct programs. [Method and limits](../docs/devlog/2026-12-25-image-handoff-and-restart.md)
+
+- [Worker exit and settings across boots](source-reimplementation/storage-services/restart-2026-12-25.tsv)
+- [Read-only block I/O and touch input](system-reconstruction/boot-kernel/restart-2026-12-25.tsv)
+- [Selection after returning from a viewer](system-reconstruction/system-ui/restart-2026-12-25.tsv)
+- [Image decoding at narrow dimensions](system-reconstruction/graphics-windowing/restart-2026-12-25.tsv)

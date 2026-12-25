@@ -1,0 +1,2 @@
+scenario	scope	image_sha256	raw_disk_sha256	program_sha256	capture_seconds	qemu_rc	observation
+direct-image-receiver	five controlled inputs	4369e8d03355931e276e6d0cc398e16a7260cb954752b47e4d98f4bbfde5b737	ce02bebf437adecd2b212c683366650efbeebd8b73a183194bb9845df1d8430e	d357g.exe=319677952b289e10cdc5ae646e5d3d1aaeff58d41a27185eb918a418f4799f4b|d270s.exe=2661e6817996dc6fc24e4e1d83b3d644fdace9945492ae551e662b38f2a46fe7	31.841	0	13 touches. Five images decoded to 887 pixels in total, including 1 by 64 and 64 by 1. Display checks used samples.

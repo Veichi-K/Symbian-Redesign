@@ -65,3 +65,11 @@ The viewer opened the selected name in a separate process. Returning restored th
 查看器在独立进程打开所选文件。返回时恢复目录、页码与选中行。
 
 [Measurements / 实测表](handoff-2026-12-25.tsv) · [Method / 方法](../../../docs/devlog/2026-12-25-file-handoff.md)
+
+## 2026-12-25 · Selection after returning from a viewer / 查看器返回后的文件选择
+
+Two names for identical image data remained distinct. A document opened in a separate viewer. The earlier image entry point still worked.
+
+同一图像的两个文件名可分别选中并返回。文档在独立查看器打开，原有图像入口也能使用。
+
+[Measurements / 实测表](restart-2026-12-25.tsv) · [Method / 方法](../../../docs/devlog/2026-12-25-image-handoff-and-restart.md)

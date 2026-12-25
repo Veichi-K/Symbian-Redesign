@@ -77,3 +77,9 @@ Historical dates in development records identify the underlying research, not th
 [Eight guest runs](devlog/2026-12-25-file-handoff.md) cover opening a selected file, restoring its location, normal worker exits and a separate same-boot settings check.
 
 新增八组客体测量，覆盖打开所选文件、返回原位置、工作进程正常退出及单独的同次启动配置读回。
+
+## 2026-12-25 · Settings across boots / 跨启动配置
+
+[Ten observations](devlog/2026-12-25-image-handoff-and-restart.md) cover settings after a normal host exit, read-only block I/O, normal worker exits and separate viewer paths.
+
+十组观测覆盖宿主正常退出后的配置读回、只读块设备、工作进程正常退出和独立查看器路径。

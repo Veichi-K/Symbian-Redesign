@@ -57,3 +57,9 @@ Connect the [document viewer and two-generation service](devlog/2026-12-25-docum
 Extend the [read-only handoff](devlog/2026-12-25-file-handoff.md) to document and image switching. Check focus after failures and track each outstanding request through shutdown. Trace settings flush and volume shutdown before testing persistence.
 
 在只读交接上整合图文切换，核对失败后的焦点与退出时每个待决请求的去向。先梳理配置刷盘和卷关闭顺序，再验证持久化。
+
+## 2026-12-25 · Viewer integration / 查看器集成
+
+Connect the new file browser to both viewers. Check the selected file after a decoding failure and trace each outstanding request to completion. Establish the shutdown and flush order before extending the [restart experiment](devlog/2026-12-25-image-handoff-and-restart.md).
+
+将新文件浏览器接入两个查看器，检查解码失败后的选中项，追踪每个待决请求的终态。扩展跨启动实验前先查明关闭和刷盘顺序。

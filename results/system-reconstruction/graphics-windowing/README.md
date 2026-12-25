@@ -60,3 +60,11 @@ The viewer read a controlled directory. Back restored the list while decoding wa
 查看器枚举受控目录。在解码待决时返回可恢复列表，退出则等待工作进程完成。
 
 [Measurements / 实测表](directory-2026-12-24.tsv) · [Method / 方法](../../../docs/devlog/2026-12-24-directory-selection.md)
+
+## 2026-12-25 · Image decoding at narrow dimensions / 窄幅图像解码
+
+A directly launched viewer decoded five images, including a single row and a single column.
+
+直接启动的查看器解码了五幅图像，其中两幅分别只有一行和一列。
+
+[Measurements / 实测表](restart-2026-12-25.tsv) · [Method / 方法](../../../docs/devlog/2026-12-25-image-handoff-and-restart.md)

@@ -57,3 +57,11 @@ Two worker studies cover normal termination. A separate settings experiment chec
 两次工作进程实验覆盖正常退出。另一次配置实验验证了同次启动中的跨进程读回。
 
 [Measurements / 实测表](handoff-2026-12-25.tsv) · [Method / 方法](../../../docs/devlog/2026-12-25-file-handoff.md)
+
+## 2026-12-25 · Worker exit and settings across boots / 工作进程退出与跨启动配置
+
+Both workers exited normally. In a separate three-boot comparison, a new emulator process read the updated value on the same disk copy.
+
+两个工作进程均正常退出。另一次三次启动对照中，新模拟器进程在同一磁盘副本读到了更新值。
+
+[Measurements / 实测表](restart-2026-12-25.tsv) · [Method / 方法](../../../docs/devlog/2026-12-25-image-handoff-and-restart.md)
