@@ -35,3 +35,11 @@ Two native processes exchanged messages in eight sessions. The fixture isolates 
 两个原生进程在八次会话中交换消息。该夹具单独验证队列行为，没有读写文件。
 
 [Measurements / 实测表](sessions-2026-12-25.tsv) · [Method / 方法](../../../docs/devlog/2026-12-25-document-sessions.md)
+
+## 2026-12-25 · Directory entries and previews / 目录条目与预览
+
+The browser enumerated a controlled read-only directory and handled preview failures.
+
+浏览器枚举受控只读目录，并处理预览失败。
+
+[Measurements / 实测表](handoff-2026-12-25.tsv) · [Method / 方法](../../../docs/devlog/2026-12-25-file-handoff.md)

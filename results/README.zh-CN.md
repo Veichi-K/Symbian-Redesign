@@ -73,3 +73,11 @@
 - [文档与图片导航](system-reconstruction/system-ui/sessions-2026-12-25.tsv)
 - [文档服务与请求身份](source-reimplementation/storage-services/sessions-2026-12-25.tsv)
 - [队列恢复实验](system-reconstruction/storage-filesystem/sessions-2026-12-25.tsv)
+
+## 2026-12-25 · 文件交接与配置服务
+
+三份测量表覆盖 8 组通过复核的客体运行和 17 个不同的程序。 [方法与限制](../docs/devlog/2026-12-25-file-handoff.md)
+
+- [从文件列表打开文档](system-reconstruction/system-ui/handoff-2026-12-25.tsv)
+- [目录条目与预览](system-reconstruction/storage-filesystem/handoff-2026-12-25.tsv)
+- [工作进程与配置服务](source-reimplementation/storage-services/handoff-2026-12-25.tsv)

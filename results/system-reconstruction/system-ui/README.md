@@ -57,3 +57,11 @@ The document viewer opened a two-page file list and returned to the home view. T
 文档查看器打开两页文件列表并返回主页。另两次图片测试通过延迟替身分别验证待决期间的返回和退出。
 
 [Measurements / 实测表](sessions-2026-12-25.tsv) · [Method / 方法](../../../docs/devlog/2026-12-25-document-sessions.md)
+
+## 2026-12-25 · Open a document from the file list / 从文件列表打开文档
+
+The viewer opened the selected name in a separate process. Returning restored the directory, page and highlighted row.
+
+查看器在独立进程打开所选文件。返回时恢复目录、页码与选中行。
+
+[Measurements / 实测表](handoff-2026-12-25.tsv) · [Method / 方法](../../../docs/devlog/2026-12-25-file-handoff.md)

@@ -76,3 +76,9 @@ The [worker review](../devlog/2026-12-24-independent-workers.md) describes proje
 [Reviewed observations](../devlog/2026-12-25-document-sessions.md) and [three tables](../../results/README.md) record the project's measurements on the [existing upstream platform](../upstream/UPSTREAMS.lock.tsv). The identifiers describe the tested inputs. The [existing grants](../../LICENSES/LICENSE-GRANTS.md) are unchanged. This update distributes no guest source, firmware, binaries, images, fonts or raw traces.
 
 本次发布项目实测事实与研究说明。上游平台及工具归属保持不变。哈希用于标识测试输入，许可范围不变，未发布客体源码、固件、二进制、镜像、字形或原始日志。
+
+## 2026-12-25 · File handoff and settings
+
+[Reviewed observations](../devlog/2026-12-25-file-handoff.md) and [three tables](../../results/README.md) record the project's measurements on the [existing upstream platform](../upstream/UPSTREAMS.lock.tsv). The identifiers describe the tested inputs. The [existing grants](../../LICENSES/LICENSE-GRANTS.md) are unchanged. This update distributes no guest source, firmware, binaries, images, fonts or raw traces.
+
+本次发布项目实测事实与研究说明。上游平台及工具归属保持不变。哈希用于标识测试输入，许可范围不变，未发布客体源码、固件、二进制、镜像、字形或原始日志。

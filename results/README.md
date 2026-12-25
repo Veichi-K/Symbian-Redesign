@@ -73,3 +73,11 @@ Three tables cover 12 reviewed guest runs and 26 distinct programs. [Method and 
 - [Document and image navigation](system-reconstruction/system-ui/sessions-2026-12-25.tsv)
 - [Document service and request identity](source-reimplementation/storage-services/sessions-2026-12-25.tsv)
 - [Queue recovery fixture](system-reconstruction/storage-filesystem/sessions-2026-12-25.tsv)
+
+## 2026-12-25 · File handoff and settings
+
+Three tables cover 8 reviewed guest runs and 17 distinct programs. [Method and limits](../docs/devlog/2026-12-25-file-handoff.md)
+
+- [Open a document from the file list](system-reconstruction/system-ui/handoff-2026-12-25.tsv)
+- [Directory entries and previews](system-reconstruction/storage-filesystem/handoff-2026-12-25.tsv)
+- [Worker lifecycle and settings](source-reimplementation/storage-services/handoff-2026-12-25.tsv)

@@ -49,3 +49,11 @@ A standalone client reused sequence numbers across two worker generations. The r
 独立客户端在两代工作进程中复用序号。应答携带代次和 32 位序号的高低两部分。
 
 [Measurements / 实测表](sessions-2026-12-25.tsv) · [Method / 方法](../../../docs/devlog/2026-12-25-document-sessions.md)
+
+## 2026-12-25 · Worker lifecycle and settings / 工作进程与配置服务
+
+Two worker studies cover normal termination. A separate settings experiment checked readback across processes in one boot.
+
+两次工作进程实验覆盖正常退出。另一次配置实验验证了同次启动中的跨进程读回。
+
+[Measurements / 实测表](handoff-2026-12-25.tsv) · [Method / 方法](../../../docs/devlog/2026-12-25-file-handoff.md)

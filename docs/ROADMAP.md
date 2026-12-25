@@ -51,3 +51,9 @@ The [read-only selection experiment](devlog/2026-12-24-directory-selection.md) r
 Connect the [document viewer and two-generation service](devlog/2026-12-25-document-sessions.md) in one session. Check page selection, focus, rejection of late replies, resource recovery and switching between documents and images.
 
 在同一会话中接通文档列表和两代服务，核对页码与焦点、迟到应答拒绝、资源回收和图文切换。
+
+## 2026-12-25 · Keep the user's place / 保留用户操作位置
+
+Extend the [read-only handoff](devlog/2026-12-25-file-handoff.md) to document and image switching. Check focus after failures and track each outstanding request through shutdown. Trace settings flush and volume shutdown before testing persistence.
+
+在只读交接上整合图文切换，核对失败后的焦点与退出时每个待决请求的去向。先梳理配置刷盘和卷关闭顺序，再验证持久化。

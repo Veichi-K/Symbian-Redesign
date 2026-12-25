@@ -71,3 +71,9 @@ Historical dates in development records identify the underlying research, not th
 [File selection and worker sessions](devlog/2026-12-25-document-sessions.md) adds three tables covering 12 accepted runs. The home view and the two-generation service were tested separately.
 
 新增三份测量表，覆盖 12 组通过复核的运行。主页选择与两代服务分别验证。
+
+## 2026-12-25 · File handoff and settings / 文件交接与配置服务
+
+[Eight guest runs](devlog/2026-12-25-file-handoff.md) cover opening a selected file, restoring its location, normal worker exits and a separate same-boot settings check.
+
+新增八组客体测量，覆盖打开所选文件、返回原位置、工作进程正常退出及单独的同次启动配置读回。
