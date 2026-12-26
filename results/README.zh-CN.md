@@ -97,3 +97,7 @@
 
 - [图像服务生命周期](system-reconstruction/graphics-windowing/session-2026-12-26.tsv)
 - [同次启动切换图文](system-reconstruction/system-ui/session-2026-12-26.tsv)
+
+## 2026-12-26 · 跨页选择与连续读取
+
+[图像与基线联测](system-reconstruction/graphics-windowing/selection-2026-12-26.tsv) · [文档与联测](system-reconstruction/system-ui/selection-2026-12-26.tsv) · [测试方法与边界](../docs/devlog/2026-12-26-document-selection.md)

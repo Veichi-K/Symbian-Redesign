@@ -89,3 +89,9 @@ Historical dates in development records identify the underlying research, not th
 [Four read-only runs](devlog/2026-12-26-image-and-document-session.md) cover the image service, recovery from a damaged file, document selection and one combined session.
 
 四次只读实测覆盖图像服务、损坏文件报错后恢复、文档选择与同次启动切换。
+
+## 2026-12-26 · Reader selection / 文档选择
+
+[Five completed runs](devlog/2026-12-26-document-selection.md) include image recovery, two combined builds and a two-page document list that marks unavailable entries.
+
+五次完成的只读实测覆盖图片报错后恢复、两个版本的图文联测和跨页文档选择。

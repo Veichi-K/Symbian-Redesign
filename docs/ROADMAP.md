@@ -69,3 +69,9 @@ Connect the new file browser to both viewers. Check the selected file after a de
 Build on the [combined session](devlog/2026-12-26-image-and-document-session.md) with bounded cancellation and repeated switching. Check delayed host input after window retirement. Verify volume geometry before converting byte offsets to narrower fields.
 
 在同次启动切换基础上验证有界取消和重复切换。检查旧窗口退役后的延迟输入。将字节偏移写入较窄字段前先验证卷几何。
+
+### After the [two-page reading test](devlog/2026-12-26-document-selection.md) / 跨页选读之后
+
+Check that the browser and reader agree on file support. Measure pending reads during a return or exit before making responsiveness claims.
+
+下一步核对浏览器与阅读器的支持范围，并测量请求尚未完成时返回和退出的实际行为。

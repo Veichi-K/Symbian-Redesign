@@ -97,3 +97,7 @@ Two tables cover four read-only runs and six distinct programs. [Method and limi
 
 - [Image service lifecycle](system-reconstruction/graphics-windowing/session-2026-12-26.tsv)
 - [Images and text in one session](system-reconstruction/system-ui/session-2026-12-26.tsv)
+
+## 2026-12-26 · Selection across pages
+
+[Image sessions and combined baseline](system-reconstruction/graphics-windowing/selection-2026-12-26.tsv) · [Reader sessions](system-reconstruction/system-ui/selection-2026-12-26.tsv) · [Method and limits](../docs/devlog/2026-12-26-document-selection.md)

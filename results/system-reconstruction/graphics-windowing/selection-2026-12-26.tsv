@@ -1,0 +1,4 @@
+scenario	touches	block_reads	bytes_read	writes	failed_writes	flushes	qemu_rc	observation
+image-restart	11	94	1407488	0	0	0	0	Two launches. A broken bitmap returned an error. A valid bitmap then yielded 4096 pixels.
+image-session	15	96	1454592	0	0	0	0	One session, three replies. An expected error and two decoded images yielded 4317 pixels across 57 reply frames including the error.
+combined-baseline	23	106	1526784	0	0	0	0	The image session was followed by two text results and one expected encoding error in the earlier viewer.

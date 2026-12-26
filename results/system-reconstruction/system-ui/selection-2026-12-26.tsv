@@ -1,0 +1,3 @@
+scenario	touches	block_reads	bytes_read	writes	failed_writes	flushes	qemu_rc	observation
+combined-polling	23	106	1529344	0	0	0	0	Same sequence with the polling reader. The two text results contained 19 and 38 UTF-16 code units.
+document-selection	17	85	1334272	0	0	0	0	Separate run with the revised list. Three reads returned 19, 12 and 38 UTF-16 code units. Two unavailable selections sent no new read.

@@ -94,3 +94,9 @@ The [worker review](../devlog/2026-12-24-independent-workers.md) describes proje
 The [study](../devlog/2026-12-26-image-and-document-session.md) and [two tables](../../results/README.md) report project observations on the [existing platform](../upstream/UPSTREAMS.lock.tsv). The [existing grants](../../LICENSES/LICENSE-GRANTS.md) are unchanged.
 
 本次增量仅含项目研究说明与测量事实。保留现有平台和工具归属，未发布源代码、测试素材、固件、二进制、磁盘或原始日志。
+
+### 2026-12-26 · Selection measurements / 选读实测
+
+The [report](../devlog/2026-12-26-document-selection.md) summarizes measurements from generated fixtures on the [existing platform](../upstream/UPSTREAMS.lock.tsv). The tables contain counts and observations only. No source, binaries, fonts, firmware or raw traces are included in this update. [License terms](../../LICENSE.md) remain unchanged.
+
+本次新增自造样本的脱敏统计及观测说明。底层平台沿用既有来源和许可，未新增授权。

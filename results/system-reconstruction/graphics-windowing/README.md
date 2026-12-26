@@ -76,3 +76,7 @@ The client received a result for each of nine requests. The service recorded a c
 客户端收到九个请求各自的结果。四次成功转换各有一次回调。
 
 [Measurements / 实测表](session-2026-12-26.tsv) · [Method / 方法](../../../docs/devlog/2026-12-26-image-and-document-session.md)
+
+## 2026-12-26 · Image requests / 图像请求
+
+[Read-only measurements / 只读实测](selection-2026-12-26.tsv) · [Method and limits / 方法与边界](../../../docs/devlog/2026-12-26-document-selection.md)

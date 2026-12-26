@@ -18,6 +18,7 @@ Our work combines independent research and upstream open-source development to m
 
 In QEMU, an ARM64 kernel runs ARM32 E32 applications. In one read-only session the browser recovered from a damaged image, displayed another image and opened a document. Each return restored the selected file. Earlier tests showed a setting surviving normal emulator exit. Clean shutdown, power-loss recovery, a full desktop and modern hardware support remain open.
 
+- [How the reader handles unavailable files](docs/devlog/2026-12-26-document-selection.md) · [Five read-only runs](results/README.md)
 - [Images and text in one boot](docs/devlog/2026-12-26-image-and-document-session.md) · [Measurements](results/README.md)
 - [Image handoff and settings across boots](docs/devlog/2026-12-25-image-handoff-and-restart.md) · [Measurements](results/README.md)
 - [From the file list to the viewer and back](docs/devlog/2026-12-25-file-handoff.md) · [Measurements](results/README.md)

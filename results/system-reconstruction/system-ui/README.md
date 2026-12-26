@@ -81,3 +81,7 @@ The browser kept the selected name after an image error, a successful decode and
 同一次启动中，图像出错、解码成功、读取文档后，浏览器都保留了所选文件名。
 
 [Measurements / 实测表](session-2026-12-26.tsv) · [Method / 方法](../../../docs/devlog/2026-12-26-image-and-document-session.md)
+
+## 2026-12-26 · Document selection / 文档选择
+
+[Read-only measurements / 只读实测](selection-2026-12-26.tsv) · [Method and limits / 方法与边界](../../../docs/devlog/2026-12-26-document-selection.md)
