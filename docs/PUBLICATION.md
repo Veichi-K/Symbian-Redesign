@@ -19,3 +19,7 @@ The public repository is a curated publication channel. The private engineering 
 | Example | TBD | TBD | TBD | TBD | TBD | Pending | TBD |
 
 No published claim without a verifiable source or explicitly bounded evidence.
+
+## License designation for new independent contributions
+
+MITNC-1.0 (MIT + No Claude) is available only for newly authored independent components where all requisite rights and compatibility are verified and the component explicitly identifies the license. Existing grants and upstream notices remain in force. See the [license policy](../LICENSE.md).
