@@ -12,7 +12,7 @@ Can the file browser keep working after a viewer reports an error? In a single Q
 |---|---|---|
 | Open damaged bitmap / 打开损坏位图 | Error, zero output pixels / 报错，零输出像素 | BAD.BMP |
 | Open valid bitmap / 打开有效位图 | 64 × 64, 53 response frames / 53 个响应帧 | GOOD.BMP |
-| Read document / 读取文档 | 38 bytes, 19 UTF-16 code units / 38 字节，19 个 UTF-16 代码单元 | BETA.TXT |
+| Read document / 读取文档 | 28 UTF-8 bytes → 19 UTF-16 code units (38 bytes) / 盘内 28 字节，响应 38 字节 | BETA.TXT |
 
 An earlier attempt used a 16-pixel window offset for the document viewer. The actual offset was 24 pixels. The viewer closed, but the test driver waited for the wrong pointer position and missed the final browser exit. We kept that attempt separate. With the coordinate correction, the same kernel and disk completed the sequence. The monitor recorded 102 reads and zero writes.
 
