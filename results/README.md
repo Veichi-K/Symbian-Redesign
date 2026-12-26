@@ -90,3 +90,10 @@ Four tables cover 10 reviewed guest observations and 10 distinct programs. [Meth
 - [Read-only block I/O and touch input](system-reconstruction/boot-kernel/restart-2026-12-25.tsv)
 - [Selection after returning from a viewer](system-reconstruction/system-ui/restart-2026-12-25.tsv)
 - [Image decoding at narrow dimensions](system-reconstruction/graphics-windowing/restart-2026-12-25.tsv)
+
+## 2026-12-26 · Image service and viewer sessions
+
+Two tables cover four read-only runs and six distinct programs. [Method and limits](../docs/devlog/2026-12-26-image-and-document-session.md)
+
+- [Image service lifecycle](system-reconstruction/graphics-windowing/session-2026-12-26.tsv)
+- [Images and text in one session](system-reconstruction/system-ui/session-2026-12-26.tsv)

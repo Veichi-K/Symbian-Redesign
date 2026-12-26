@@ -83,3 +83,9 @@ Historical dates in development records identify the underlying research, not th
 [Ten observations](devlog/2026-12-25-image-handoff-and-restart.md) cover settings after a normal host exit, read-only block I/O, normal worker exits and separate viewer paths.
 
 十组观测覆盖宿主正常退出后的配置读回、只读块设备、工作进程正常退出和独立查看器路径。
+
+## 2026-12-26 · Image and document session / 同次启动图文会话
+
+[Four read-only runs](devlog/2026-12-26-image-and-document-session.md) cover the image service, recovery from a damaged file, document selection and one combined session.
+
+四次只读实测覆盖图像服务、损坏文件报错后恢复、文档选择与同次启动切换。

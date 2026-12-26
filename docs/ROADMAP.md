@@ -63,3 +63,9 @@ Extend the [read-only handoff](devlog/2026-12-25-file-handoff.md) to document an
 Connect the new file browser to both viewers. Check the selected file after a decoding failure and trace each outstanding request to completion. Establish the shutdown and flush order before extending the [restart experiment](devlog/2026-12-25-image-handoff-and-restart.md).
 
 将新文件浏览器接入两个查看器，检查解码失败后的选中项，追踪每个待决请求的终态。扩展跨启动实验前先查明关闭和刷盘顺序。
+
+## 2026-12-26 · Sustained use / 连续使用
+
+Build on the [combined session](devlog/2026-12-26-image-and-document-session.md) with bounded cancellation and repeated switching. Check delayed host input after window retirement. Verify volume geometry before converting byte offsets to narrower fields.
+
+在同次启动切换基础上验证有界取消和重复切换。检查旧窗口退役后的延迟输入。将字节偏移写入较窄字段前先验证卷几何。

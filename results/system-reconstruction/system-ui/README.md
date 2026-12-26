@@ -73,3 +73,11 @@ Two names for identical image data remained distinct. A document opened in a sep
 同一图像的两个文件名可分别选中并返回。文档在独立查看器打开，原有图像入口也能使用。
 
 [Measurements / 实测表](restart-2026-12-25.tsv) · [Method / 方法](../../../docs/devlog/2026-12-25-image-handoff-and-restart.md)
+
+## 2026-12-26 · Images and text in one session / 同次启动切换图文
+
+The browser kept the selected name after an image error, a successful decode and a document read in the same boot.
+
+同一次启动中，图像出错、解码成功、读取文档后，浏览器都保留了所选文件名。
+
+[Measurements / 实测表](session-2026-12-26.tsv) · [Method / 方法](../../../docs/devlog/2026-12-26-image-and-document-session.md)

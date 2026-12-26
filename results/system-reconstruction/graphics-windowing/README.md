@@ -68,3 +68,11 @@ A directly launched viewer decoded five images, including a single row and a sin
 直接启动的查看器解码了五幅图像，其中两幅分别只有一行和一列。
 
 [Measurements / 实测表](restart-2026-12-25.tsv) · [Method / 方法](../../../docs/devlog/2026-12-25-image-handoff-and-restart.md)
+
+## 2026-12-26 · Image service lifecycle / 图像服务生命周期
+
+The client received a result for each of nine requests. The service recorded a callback only for the four successful conversions.
+
+客户端收到九个请求各自的结果。四次成功转换各有一次回调。
+
+[Measurements / 实测表](session-2026-12-26.tsv) · [Method / 方法](../../../docs/devlog/2026-12-26-image-and-document-session.md)

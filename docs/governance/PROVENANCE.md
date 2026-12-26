@@ -88,3 +88,9 @@ The [worker review](../devlog/2026-12-24-independent-workers.md) describes proje
 [Project observations](../devlog/2026-12-25-image-handoff-and-restart.md) and [four tables](../../results/README.md) describe measurements on the [existing NeoSymbian platform](../upstream/UPSTREAMS.lock.tsv), including a comparison of two derivative kernels. The [existing grants](../../LICENSES/LICENSE-GRANTS.md) are unchanged.
 
 本次仅发布项目实测事实与研究说明，包括两个 NeoSymbian 衍生内核的对照。测试输入以摘要标识。授权范围不变，未发布客体源码、二进制、固件、镜像或原始日志。
+
+## 2026-12-26 · Viewer lifecycle measurements
+
+The [study](../devlog/2026-12-26-image-and-document-session.md) and [two tables](../../results/README.md) report project observations on the [existing platform](../upstream/UPSTREAMS.lock.tsv). The [existing grants](../../LICENSES/LICENSE-GRANTS.md) are unchanged.
+
+本次增量仅含项目研究说明与测量事实。保留现有平台和工具归属，未发布源代码、测试素材、固件、二进制、磁盘或原始日志。

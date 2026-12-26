@@ -90,3 +90,10 @@
 - [只读块设备与触摸输入](system-reconstruction/boot-kernel/restart-2026-12-25.tsv)
 - [查看器返回后的文件选择](system-reconstruction/system-ui/restart-2026-12-25.tsv)
 - [窄幅图像解码](system-reconstruction/graphics-windowing/restart-2026-12-25.tsv)
+
+## 2026-12-26 · 图像服务与图文应用切换
+
+两份测量表覆盖四次只读运行和六个程序。 [方法与限制](../docs/devlog/2026-12-26-image-and-document-session.md)
+
+- [图像服务生命周期](system-reconstruction/graphics-windowing/session-2026-12-26.tsv)
+- [同次启动切换图文](system-reconstruction/system-ui/session-2026-12-26.tsv)

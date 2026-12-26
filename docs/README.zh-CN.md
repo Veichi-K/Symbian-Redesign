@@ -16,8 +16,9 @@ Symbian系统、Nokia手机给我们留下了那个时代不可磨灭的记忆�
 
 > **研究实验阶段。** 尚非完整可用系统，也未发布可刷写手机固件。
 
-在 QEMU 中，ARM64 内核运行 ARM32 E32 应用。从查看器返回后，文件浏览器能保留原选中项。模拟器正常退出后，新进程从同一磁盘副本读到了更新后的配置。客体有序关机、断电恢复、完整桌面和现代硬件适配仍待验证。
+在 QEMU 中，ARM64 内核运行 ARM32 E32 应用。一次只读会话中，文件浏览器在图像损坏报错后继续显示另一幅图并打开文档，三次返回均保留原选中项。此前已验证模拟器正常退出后可读回配置。客体有序关机、断电恢复、完整桌面和现代硬件支持仍待验证。
 
+- [同次启动切换图文应用](devlog/2026-12-26-image-and-document-session.md) · [实测数据](../results/README.zh-CN.md)
 - [图文交接与跨启动配置](devlog/2026-12-25-image-handoff-and-restart.md) · [实测数据](../results/README.zh-CN.md)
 - [从文件列表打开文档并返回](devlog/2026-12-25-file-handoff.md) · [实测数据](../results/README.zh-CN.md)
 - [文件选择与工作进程会话](devlog/2026-12-25-document-sessions.md) · [实测数据](../results/README.zh-CN.md)
