@@ -76,3 +76,5 @@ Symbian系统、Nokia手机给我们留下了那个时代不可磨灭的记忆�
 本仓库按照来源及具体授权管理许可证。指定的独立 E32 软件及四份历史自研源码采用 Apache-2.0，列明的自研文字采用 CC BY 4.0；不设全仓统一许可证。NeoSymbian/build 和 Phorepoc/symbian-2010 的仓库页面均声明 EPL-1.0；具体内容仍须逐项核验并保留原始版权、许可证和 NOTICE。历史源码、固件和 SDK 的许可与分发条件须分别核实。
 
 [许可政策](../LICENSE.md) · [授权清单](../LICENSES/LICENSE-GRANTS.md)
+
+对于今后权利明确且逐项声明的新增独立自研组件，项目选择 [MITNC-1.0（MIT + No Claude）](../LICENSES/MITNC-1.0.txt)。旧有许可保持不变，这不是全仓限制，也不是 OSI 认可的开源许可证。
