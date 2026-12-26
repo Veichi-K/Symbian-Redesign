@@ -1,6 +1,6 @@
 # Disclaimer / 独立项目与实验边界声明
 
-Symbian-Redesign is an independent community-oriented research effort. It is not an official Nokia, Symbian, NeoSymbian or other upstream release, and it is not affiliated with or endorsed by those projects or organizations.
+Symbian Rebuild (formerly Symbian-Redesign) is an independent community-oriented research effort. It is not an official Nokia, Symbian, NeoSymbian or other upstream release, and it is not affiliated with or endorsed by those projects or organizations.
 
 Historical research results reflect specific tested configurations; they do not guarantee support for all Symbian applications, hardware, modern hosts or real phones. Experimental software may fail or corrupt test data if misused. Use isolated, disposable copies and avoid production/device flashing without a separate verified process. No proprietary firmware or SDK rights are granted by this repository. Names identify the technologies discussed; rights remain with their respective holders.
 
