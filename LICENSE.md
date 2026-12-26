@@ -1,6 +1,6 @@
 # Licensing policy / 许可治理
 
-Symbian-Redesign is a multi-origin research repository. Individual files or clearly identified components may be licensed separately. **No repository-wide license overrides third-party rights.** Standard license texts are in [LICENSES/](LICENSES/README.md).
+Symbian Rebuild (formerly Symbian-Redesign) is a multi-origin research repository. Individual files or clearly identified components may be licensed separately. **No repository-wide license overrides third-party rights.** Standard license texts are in [LICENSES/](LICENSES/README.md).
 
 ## Classification and active policy / 分类与现行方案
 
