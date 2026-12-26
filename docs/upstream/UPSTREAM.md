@@ -1,6 +1,6 @@
 # Upstream relationships / 上游关系
 
-Symbian-Redesign is an independent project and public research hub, not a GitHub fork of NeoSymbian. The existing internal development repository remains separate.
+Symbian Rebuild (formerly Symbian-Redesign) is an independent project and public research hub, not a GitHub fork of NeoSymbian. The existing internal development repository remains separate.
 
 We study historical Symbian source and the work of [SymbianSource](https://github.com/SymbianSource), [Phorepoc/symbian-2010](https://github.com/Phorepoc/symbian-2010), and [NeoSymbian](https://github.com/NeoSymbian). See [SOURCES.md](SOURCES.md) for archive provenance leads and redistribution boundaries.
 
