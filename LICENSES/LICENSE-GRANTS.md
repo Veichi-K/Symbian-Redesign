@@ -1,6 +1,6 @@
 # Active license grants / 已生效许可范围
 
-Effective 2026-12-22, the maintainer of Symbian-Redesign (Veichi-K) approves the following public licensing designations for the project's own contributions, to the extent it holds or controls the applicable rights. No exclusive or third-party rights are regranted, and this is not a blanket license for the repository.
+Effective 2026-12-22, the maintainer of Symbian Rebuild (formerly Symbian-Redesign; Veichi-K) approves the following public licensing designations for the project's own contributions, to the extent it holds or controls the applicable rights. No exclusive or third-party rights are regranted, and this is not a blanket license for the repository.
 
 ## Apache-2.0 — independent software
 
