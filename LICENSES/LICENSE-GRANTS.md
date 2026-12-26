@@ -33,7 +33,7 @@ Effective 2026-12-22, explicitly approved by the maintainer. Copyright 2026 the 
 
 ## CC BY 4.0 — original textual documentation
 
-The following project-authored textual content is licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/), with [legal code](CC-BY-4.0.txt). Recommended attribution: “Symbian-Redesign contributors (Veichi-K), [Symbian-Redesign](https://github.com/Veichi-K/Symbian-Redesign), CC BY 4.0”; indicate modifications and retain prior attribution as applicable.
+The following project-authored textual content is licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/), with [legal code](CC-BY-4.0.txt). Recommended attribution: “Symbian-Redesign contributors (Veichi-K), [Symbian-Redesign](https://github.com/Veichi-K/Symbian-rebuild), CC BY 4.0”; indicate modifications and retain prior attribution as applicable.
 
 - `README.md`, `docs/upstream/SOURCES.md`, `docs/CHANGELOG.md`, `LICENSE.md`, `LICENSES/LICENSE-GRANTS.md`
 - `docs/upstream/UPSTREAM.md`, `docs/governance/PROVENANCE.md`, `docs/governance/ACKNOWLEDGEMENTS.md`, `NOTICE`, `.github/CONTRIBUTING.md`, `.github/SECURITY.md`, `docs/governance/DISCLAIMER.md`
@@ -51,3 +51,9 @@ Language split on 2026-12-22: the previously listed README's Chinese text is pre
 The CC BY grant is text-only. The historical screenshot `independent/cone-demo/sr046-native-cone.png`, third-party materials, trademarks, fonts, archived Symbian source, NeoSymbian and other upstream code, firmware, SDK, ROM images, third-party license texts and any unlisted files do not acquire either license by this declaration. Applicable third-party terms remain unchanged. Future components require a separate scope declaration.
 
 中文：2026-12-22 由项目负责人确认生效。独立 E32 工具及公开测试使用 Apache-2.0；上述文件中的项目自研文字使用 CC BY 4.0。截图、上游及第三方材料、固件、SDK 和未列文件不在此次许可范围。保留真实原始来源和署名。
+
+## MITNC-1.0 — policy for future independent contributions
+
+On 2026-12-26 the maintainer selected [MITNC-1.0 (MIT + No Claude)](MITNC-1.0.txt) for future independently authored components under the project's full control, with explicit per-file or component designation and license compatibility review. No existing file or prior grant is re-licensed by this policy. The source-available license does not override upstream obligations. Existing grants listed above remain effective on their original terms.
+
+中文：2026-12-26 负责人确认 MITNC-1.0 用于后续权利明确、逐项标注的新增独立自研组件；不对现有文件追溯改许可或叠加冲突条款。
