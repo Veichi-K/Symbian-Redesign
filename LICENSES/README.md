@@ -14,3 +14,5 @@ The unmodified text copies are obtained from the SPDX project's [license-list-da
 | GPL-3.0-or-later WITH GCC-exception-3.1 | Applicable GCC runtime files, only where upstream grants the exception |
 
 中文：本目录仅保存原文供审核使用；任何文件适用哪项许可证，必须通过具体来源和明确授权确定。不可因目录存在就将全仓全部许可化。
+
+新增参考：[MITNC-1.0](MITNC-1.0.txt)（MIT + No Claude；`LicenseRef-MITNC-1.0`），原文来自 [the-shop/mitnc frozen v1.0](https://github.com/the-shop/mitnc/blob/main/versions/MITNC-1.0/LICENSE)，仅版权人行改为 Veichi-K。仅用于明确指定的未来自研组件，不能覆盖既有及第三方许可证。
