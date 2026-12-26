@@ -76,3 +76,5 @@ Contributions and reproducible technical discussion are welcome.
 Licensing is determined by origin and explicit grants. Apache-2.0 applies to the specified independent E32 software and four historical source components, and CC BY 4.0 to the listed original text. There is no blanket license. NeoSymbian/build and Phorepoc/symbian-2010 declare EPL-1.0 at repository level; each component's actual terms and notices are preserved. Firmware, SDKs and historic source require separate verification.
 
 [License policy](LICENSE.md) · [License register](LICENSES/LICENSE-GRANTS.md)
+
+For new independent components explicitly designated after rights review, the maintainer has selected [MITNC-1.0 (MIT + No Claude)](LICENSES/MITNC-1.0.txt). Prior grants remain unchanged; this is not an OSI-approved open-source license or a repository-wide restriction.
