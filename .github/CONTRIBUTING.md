@@ -18,3 +18,7 @@ Welcome to discussions about general-purpose Symbian modernization, reproducible
 Contributions are reviewed before merge. Do not assume one license applies to the entire repository; discuss the applicable license explicitly before including a new contribution. Submit only material you have the right to share.
 
 中文：欢迎可复现、来源清晰的贡献。实际运行证据与静态分析分开记录，涉及第三方成果必须保留原许可证和署名。未经审核不合并、不公开来源不明材料。
+
+## License designation for new independent contributions
+
+MITNC-1.0 (MIT + No Claude) is available only for newly authored independent components where all requisite rights and compatibility are verified and the component explicitly identifies the license. Existing grants and upstream notices remain in force. See the [license policy](../LICENSE.md).
